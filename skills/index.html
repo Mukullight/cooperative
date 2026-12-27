@@ -19,7 +19,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
   <link rel="preload" href="../assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/site.css?v=20261227151728">
+  <link rel="stylesheet" href="../assets/site.css?v=20261227153122">
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -33,13 +33,37 @@
         <a href="../research/">Research</a>
         <a href="../projects/">Projects</a>
         <a href="../experience/">Experience</a>
+        <a href="./" aria-current="page">Skills</a>
         <a href="../writing/">Writing</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
     
-    <div class="wrap page-title"><h1>Skills</h1></div>
+<div class="wrap skills-hero">
+  <h1>Skills</h1>
+  <div class="colonnade" aria-hidden="true">
     
+    <span class="pillar pillar-green" style="--h:44%;--i:0"></span>
+    
+    <span class="pillar pillar-white" style="--h:70%;--i:1"><img src="../images/skills/pytorch.svg" alt=""></span>
+    
+    <span class="pillar pillar-mint" style="--h:54%;--i:2"></span>
+    
+    <span class="pillar pillar-white" style="--h:100%;--i:3"><img src="../images/skills/python.svg" alt=""></span>
+    
+    <span class="pillar pillar-green" style="--h:78%;--i:4"></span>
+    
+    <span class="pillar pillar-white" style="--h:60%;--i:5"><img src="../images/skills/huggingface.svg" alt=""></span>
+    
+    <span class="pillar pillar-mint" style="--h:88%;--i:6"></span>
+    
+    <span class="pillar pillar-white" style="--h:50%;--i:7"><img src="../images/skills/neo4j.svg" alt=""></span>
+    
+    <span class="pillar pillar-green" style="--h:72%;--i:8"></span>
+    
+  </div>
+</div>
+
   </header>
 
   
@@ -52,54 +76,593 @@
     
 
 
-<section class="band tone-white" id="ai-safety">
+<section class="band tone-grey" id="ai-safety">
   <div class="wrap">
     <div class="split"><h2 class="h2">AI safety</h2><p class="intro">Frameworks and tools for AI governance, security, evaluation and explainability.</p></div>
-    <div class="cols cols-4">
-      
-      <div class="col"><h3 class="col-t">AI governance & compliance</h3><ul class="plain"><li>NIST AI RMF</li><li>EU AI Act</li><li>ISO/IEC 42001</li><li>OWASP LLM Top-10</li><li>MITRE ATLAS</li><li>SaferAI Framework</li></ul></div>
-      
-      <div class="col"><h3 class="col-t">AI security & guardrails</h3><ul class="plain"><li>Garak</li><li>PyRIT</li><li>Promptfoo</li><li>Giskard</li><li>DeepEval</li><li>LLM Guard</li><li>Guardrails AI</li><li>NeMo Guardrails</li><li>Bedrock Guardrails</li><li>Rebuff</li><li>HarmBench</li><li>ART</li></ul></div>
-      
-      <div class="col"><h3 class="col-t">AI evaluation & monitoring</h3><ul class="plain"><li>Inspect</li><li>lm-evaluation-harness</li><li>HELM</li><li>Langfuse</li><li>Arize Phoenix</li><li>WhyLabs</li><li>Weights & Biases</li><li>Evidently AI</li></ul></div>
-      
-      <div class="col"><h3 class="col-t">Explainability & alignment</h3><ul class="plain"><li>SHAP</li><li>LIME</li><li>Captum</li><li>InterpretML</li><li>TransformerLens</li><li>SAELens</li><li>RLHF</li><li>DPO</li><li>Constitutional AI</li><li>TRL</li></ul></div>
-      
+    
+    <div class="skill-group">
+      <h3 class="col-t">AI governance & compliance</h3>
+      <ul class="skills">
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/nist.png" alt="" loading="lazy"></span>
+  <strong>NIST AI RMF</strong><span class="meta">NIST</span>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/euaiact.svg" alt="" loading="lazy"></span>
+  <strong>EU AI Act</strong><span class="meta">European Union</span>
+</li>
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/iso.svg" alt="" loading="lazy"></span>
+  <strong>ISO/IEC 42001</strong><span class="meta">AI management system</span>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/owasp.png" alt="" loading="lazy"></span>
+  <strong>OWASP LLM Top-10</strong><span class="meta">OWASP</span>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/mitreatlas.png" alt="" loading="lazy"></span>
+  <strong>MITRE ATLAS</strong><span class="meta">MITRE</span>
+</li>
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/saferai.svg" alt="" loading="lazy"></span>
+  <strong>SaferAI Framework</strong><span class="meta">SaferAI</span>
+</li>
+        
+      </ul>
     </div>
+    
+    <div class="skill-group">
+      <h3 class="col-t">AI security & guardrails</h3>
+      <ul class="skills">
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/garak.svg" alt="" loading="lazy"></span>
+  <strong>Garak</strong><span class="meta">NVIDIA</span>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/pyrit.png" alt="" loading="lazy"></span>
+  <strong>PyRIT</strong><span class="meta">Microsoft Azure</span>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/promptfoo.png" alt="" loading="lazy"></span>
+  <strong>Promptfoo</strong><span class="meta">Red-teaming</span>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/giskard.png" alt="" loading="lazy"></span>
+  <strong>Giskard</strong><span class="meta">LLM testing</span>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/deepeval.png" alt="" loading="lazy"></span>
+  <strong>DeepEval</strong><span class="meta">Confident AI</span>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/protectai.png" alt="" loading="lazy"></span>
+  <strong>LLM Guard</strong><span class="meta">Protect AI</span>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/guardrailsai.png" alt="" loading="lazy"></span>
+  <strong>Guardrails AI</strong><span class="meta">Validation</span>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/garak.svg" alt="" loading="lazy"></span>
+  <strong>NeMo Guardrails</strong><span class="meta">NVIDIA</span>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/aws.png" alt="" loading="lazy"></span>
+  <strong>Bedrock Guardrails</strong><span class="meta">AWS</span>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/protectai.png" alt="" loading="lazy"></span>
+  <strong>Rebuff</strong><span class="meta">Protect AI</span>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/harmbench.png" alt="" loading="lazy"></span>
+  <strong>HarmBench</strong><span class="meta">Center for AI Safety</span>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/art.png" alt="" loading="lazy"></span>
+  <strong>ART</strong><span class="meta">Adversarial Robustness Toolbox</span>
+</li>
+        
+      </ul>
+    </div>
+    
+    <div class="skill-group">
+      <h3 class="col-t">AI evaluation & monitoring</h3>
+      <ul class="skills">
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/gauge.svg" alt="" loading="lazy"></span>
+  <strong>Inspect</strong><span class="meta">UK AI Security Institute</span>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/eleuther.png" alt="" loading="lazy"></span>
+  <strong>lm-evaluation-harness</strong><span class="meta">EleutherAI</span>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/helm.png" alt="" loading="lazy"></span>
+  <strong>HELM</strong><span class="meta">Stanford CRFM</span>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/langfuse.png" alt="" loading="lazy"></span>
+  <strong>Langfuse</strong><span class="meta">LLM observability</span>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/arize.png" alt="" loading="lazy"></span>
+  <strong>Arize Phoenix</strong><span class="meta">Arize AI</span>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/whylabs.png" alt="" loading="lazy"></span>
+  <strong>WhyLabs</strong><span class="meta">Monitoring</span>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/wandb.svg" alt="" loading="lazy"></span>
+  <strong>Weights & Biases</strong><span class="meta">Experiment tracking</span>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/evidently.png" alt="" loading="lazy"></span>
+  <strong>Evidently AI</strong><span class="meta">Drift & quality</span>
+</li>
+        
+      </ul>
+    </div>
+    
+    <div class="skill-group">
+      <h3 class="col-t">Explainability & alignment</h3>
+      <ul class="skills">
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/shap.png" alt="" loading="lazy"></span>
+  <strong>SHAP</strong><span class="meta">Shapley values</span>
+</li>
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/lime.svg" alt="" loading="lazy"></span>
+  <strong>LIME</strong><span class="meta">Local surrogates</span>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/pytorch.svg" alt="" loading="lazy"></span>
+  <strong>Captum</strong><span class="meta">PyTorch</span>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/interpretml.png" alt="" loading="lazy"></span>
+  <strong>InterpretML</strong><span class="meta">Microsoft</span>
+</li>
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/transformerlens.svg" alt="" loading="lazy"></span>
+  <strong>TransformerLens</strong><span class="meta">Mech. interp</span>
+</li>
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/saelens.svg" alt="" loading="lazy"></span>
+  <strong>SAELens</strong><span class="meta">Sparse autoencoders</span>
+</li>
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/rlhf.svg" alt="" loading="lazy"></span>
+  <strong>RLHF</strong><span class="meta">Human feedback</span>
+</li>
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/dpo.svg" alt="" loading="lazy"></span>
+  <strong>DPO</strong><span class="meta">Preference optimisation</span>
+</li>
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/cai.svg" alt="" loading="lazy"></span>
+  <strong>Constitutional AI</strong><span class="meta">Principle-based</span>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/huggingface.svg" alt="" loading="lazy"></span>
+  <strong>TRL</strong><span class="meta">Hugging Face</span>
+</li>
+        
+      </ul>
+    </div>
+    
   </div>
 </section>
 
 
-<section class="band tone-grey" id="engineering">
+<section class="band tone-green" id="engineering">
   <div class="wrap">
     <div class="split"><h2 class="h2">Engineering</h2><p class="intro">Languages, ML frameworks, databases, MLOps and cloud.</p></div>
-    <div class="cols cols-5">
-      
-      <div class="col"><h3 class="col-t">Programming languages</h3><ul class="plain"><li>Python</li><li>TypeScript</li><li>JavaScript</li><li>Java</li><li>C#</li><li>C</li><li>SQL</li><li>Cypher</li><li>HTML</li><li>CSS</li><li>LaTeX</li></ul></div>
-      
-      <div class="col"><h3 class="col-t">Machine learning</h3><ul class="plain"><li>PyTorch</li><li>TensorFlow</li><li>scikit-learn</li><li>spaCy</li><li>Hugging Face</li></ul></div>
-      
-      <div class="col"><h3 class="col-t">Databases</h3><ul class="plain"><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>Chroma</li><li>SQLite</li><li>Neo4j</li><li>Redis</li><li>DuckDB</li></ul></div>
-      
-      <div class="col"><h3 class="col-t">MLOps frameworks</h3><ul class="plain"><li>Kubeflow</li><li>MLflow</li><li>Airflow</li><li>DVC</li><li>Docker</li><li>Kubernetes</li><li>OpenShift</li><li>AWS SageMaker</li><li>Databricks</li></ul></div>
-      
-      <div class="col"><h3 class="col-t">Cloud & architecture</h3><ul class="plain"><li>AWS</li><li>Google Cloud</li><li>Alibaba Cloud</li><li>IBM Cloud</li><li>Linux</li><li>Load balancing</li><li>Horizontal & vertical scaling</li><li>Sharding</li><li>Replication</li><li>Idempotency</li><li>Cloud-native security</li><li>Distributed computing</li></ul></div>
-      
+    
+    <div class="skill-group">
+      <h3 class="col-t">Programming languages</h3>
+      <ul class="skills">
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/python.svg" alt="" loading="lazy"></span>
+  <strong>Python</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/typescript.svg" alt="" loading="lazy"></span>
+  <strong>TypeScript</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/javascript.svg" alt="" loading="lazy"></span>
+  <strong>JavaScript</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/java.png" alt="" loading="lazy"></span>
+  <strong>Java</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/csharp.svg" alt="" loading="lazy"></span>
+  <strong>C#</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/c.svg" alt="" loading="lazy"></span>
+  <strong>C</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/sql.png" alt="" loading="lazy"></span>
+  <strong>SQL</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/neo4j.svg" alt="" loading="lazy"></span>
+  <strong>Cypher</strong><span class="meta">Neo4j</span>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/html.svg" alt="" loading="lazy"></span>
+  <strong>HTML</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/css.svg" alt="" loading="lazy"></span>
+  <strong>CSS</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/latex.svg" alt="" loading="lazy"></span>
+  <strong>LaTeX</strong>
+</li>
+        
+      </ul>
     </div>
+    
+    <div class="skill-group">
+      <h3 class="col-t">Machine learning</h3>
+      <ul class="skills">
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/pytorch.svg" alt="" loading="lazy"></span>
+  <strong>PyTorch</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/tensorflow.svg" alt="" loading="lazy"></span>
+  <strong>TensorFlow</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/scikitlearn.svg" alt="" loading="lazy"></span>
+  <strong>scikit-learn</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/spacy.svg" alt="" loading="lazy"></span>
+  <strong>spaCy</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/huggingface.svg" alt="" loading="lazy"></span>
+  <strong>Hugging Face</strong>
+</li>
+        
+      </ul>
+    </div>
+    
+    <div class="skill-group">
+      <h3 class="col-t">Databases</h3>
+      <ul class="skills">
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/postgres.svg" alt="" loading="lazy"></span>
+  <strong>PostgreSQL</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/mysql.svg" alt="" loading="lazy"></span>
+  <strong>MySQL</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/mongodb.png" alt="" loading="lazy"></span>
+  <strong>MongoDB</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/chroma.png" alt="" loading="lazy"></span>
+  <strong>Chroma</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/sqlite.svg" alt="" loading="lazy"></span>
+  <strong>SQLite</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/neo4j.svg" alt="" loading="lazy"></span>
+  <strong>Neo4j</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/redis.svg" alt="" loading="lazy"></span>
+  <strong>Redis</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/duckdb.svg" alt="" loading="lazy"></span>
+  <strong>DuckDB</strong>
+</li>
+        
+      </ul>
+    </div>
+    
+    <div class="skill-group">
+      <h3 class="col-t">MLOps frameworks</h3>
+      <ul class="skills">
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/kubeflow.svg" alt="" loading="lazy"></span>
+  <strong>Kubeflow</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/mlflow.svg" alt="" loading="lazy"></span>
+  <strong>MLflow</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/airflow.svg" alt="" loading="lazy"></span>
+  <strong>Airflow</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/dvc.svg" alt="" loading="lazy"></span>
+  <strong>DVC</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/docker2.svg" alt="" loading="lazy"></span>
+  <strong>Docker</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/kubernetes.svg" alt="" loading="lazy"></span>
+  <strong>Kubernetes</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/openshift.svg" alt="" loading="lazy"></span>
+  <strong>OpenShift</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/aws.png" alt="" loading="lazy"></span>
+  <strong>AWS SageMaker</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/databricks.svg" alt="" loading="lazy"></span>
+  <strong>Databricks</strong>
+</li>
+        
+      </ul>
+    </div>
+    
+    <div class="skill-group">
+      <h3 class="col-t">Cloud & architecture</h3>
+      <ul class="skills">
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/aws.png" alt="" loading="lazy"></span>
+  <strong>AWS</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/gcp.svg" alt="" loading="lazy"></span>
+  <strong>Google Cloud</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/alibabacloud.svg" alt="" loading="lazy"></span>
+  <strong>Alibaba Cloud</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/ibmcloud.png" alt="" loading="lazy"></span>
+  <strong>IBM Cloud</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch"><img src="../images/skills/linux.svg" alt="" loading="lazy"></span>
+  <strong>Linux</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/loadbalancing.svg" alt="" loading="lazy"></span>
+  <strong>Load balancing</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/scaling.svg" alt="" loading="lazy"></span>
+  <strong>Horizontal & vertical scaling</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/sharding.svg" alt="" loading="lazy"></span>
+  <strong>Sharding</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/replication.svg" alt="" loading="lazy"></span>
+  <strong>Replication</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/idempotency.svg" alt="" loading="lazy"></span>
+  <strong>Idempotency</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/cloudsecurity.svg" alt="" loading="lazy"></span>
+  <strong>Cloud-native security</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/distributed.svg" alt="" loading="lazy"></span>
+  <strong>Distributed computing</strong>
+</li>
+        
+      </ul>
+    </div>
+    
   </div>
 </section>
 
 
-<section class="band tone-white" id="business">
+<section class="band tone-deep" id="business">
   <div class="wrap">
     <div class="split"><h2 class="h2">Sales & customer engagement</h2></div>
-    <div class="cols cols-4">
-      
-      <div class="col"><h3 class="col-t">Technical sales</h3><ul class="plain"><li>Solution selling</li><li>Discovery & requirements</li><li>Product demos</li><li>POC design & delivery</li><li>RFP/RFI & security questionnaires</li><li>Technical objection handling</li><li>Competitive positioning</li><li>Value-based selling</li><li>Pre-sales solution architecture</li></ul></div>
-      
-      <div class="col"><h3 class="col-t">Customer engagement</h3><ul class="plain"><li>Executive presentations</li><li>Technical workshops</li><li>Stakeholder management</li><li>Customer onboarding</li><li>Webinars & conference talks</li><li>Technical writing</li><li>Cross-functional collaboration</li><li>Event management</li></ul></div>
-      
+    
+    <div class="skill-group">
+      <h3 class="col-t">Technical sales</h3>
+      <ul class="skills">
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/solutionselling.svg" alt="" loading="lazy"></span>
+  <strong>Solution selling</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/discovery.svg" alt="" loading="lazy"></span>
+  <strong>Discovery & requirements</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/demos.svg" alt="" loading="lazy"></span>
+  <strong>Product demos</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/poc.svg" alt="" loading="lazy"></span>
+  <strong>POC design & delivery</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/rfp.svg" alt="" loading="lazy"></span>
+  <strong>RFP/RFI & security questionnaires</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/objections.svg" alt="" loading="lazy"></span>
+  <strong>Technical objection handling</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/positioning.svg" alt="" loading="lazy"></span>
+  <strong>Competitive positioning</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/valueselling.svg" alt="" loading="lazy"></span>
+  <strong>Value-based selling</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/presales.svg" alt="" loading="lazy"></span>
+  <strong>Pre-sales solution architecture</strong>
+</li>
+        
+      </ul>
     </div>
+    
+    <div class="skill-group">
+      <h3 class="col-t">Customer engagement</h3>
+      <ul class="skills">
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/execpresent.svg" alt="" loading="lazy"></span>
+  <strong>Executive presentations</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/workshops.svg" alt="" loading="lazy"></span>
+  <strong>Technical workshops</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/stakeholders.svg" alt="" loading="lazy"></span>
+  <strong>Stakeholder management</strong><span class="meta">CISO · Engineering · Legal</span>
+</li>
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/onboarding.svg" alt="" loading="lazy"></span>
+  <strong>Customer onboarding</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/webinars.svg" alt="" loading="lazy"></span>
+  <strong>Webinars & conference talks</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/techwriting.svg" alt="" loading="lazy"></span>
+  <strong>Technical writing</strong>
+</li>
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/crossfunctional.svg" alt="" loading="lazy"></span>
+  <strong>Cross-functional collaboration</strong><span class="meta">Product · Engineering · Sales</span>
+</li>
+        
+<li class="skill">
+  <span class="arch arch-line"><img src="../images/skills/line/events.svg" alt="" loading="lazy"></span>
+  <strong>Event management</strong>
+</li>
+        
+      </ul>
+    </div>
+    
   </div>
 </section>
 
@@ -117,7 +680,7 @@
       </div>
       <div class="foot-nav">
         <nav aria-label="Footer">
-          <a href="../research/">Research</a><a href="../projects/">Projects</a><a href="../experience/">Experience</a><a href="../writing/">Writing</a><a href="./">Skills</a><a href="../bookshelf/">Bookshelf</a>
+          <a href="../research/">Research</a><a href="../projects/">Projects</a><a href="../experience/">Experience</a><a href="./">Skills</a><a href="../writing/">Writing</a><a href="../bookshelf/">Bookshelf</a>
         </nav>
         <nav aria-label="Profiles">
           <a href="../assets/Mukul_Namagiri_CV.pdf">CV (PDF)</a>
@@ -132,6 +695,6 @@
       </div>
     </div>
   </footer>
-  <script src="../assets/site.js?v=20261227151728" defer></script>
+  <script src="../assets/site.js?v=20261227153122" defer></script>
 </body>
 </html>
