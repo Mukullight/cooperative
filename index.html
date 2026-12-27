@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mukul Namagiri</title>
+  <meta name="description" content="Portfolio of Mukul Namagiri, AI engineer. Agent monitoring, interpretability, AI governance and applied machine learning.">
+  <meta name="author" content="Mukul Namagiri">
+  <meta name="theme-color" content="#00dc96">
+  <link rel="canonical" href="https://mukullight.github.io/cooperative/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mukul Namagiri">
+  <meta property="og:description" content="Portfolio of Mukul Namagiri, AI engineer. Agent monitoring, interpretability, AI governance and applied machine learning.">
+  <meta property="og:url" content="https://mukullight.github.io/cooperative/">
+  <meta property="og:image" content="https://mukullight.github.io/cooperative/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta property="og:image:alt" content="Mukul Namagiri, AI engineer">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/site.css?v=20261227151728">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top tone-green" id="top">
+    <div class="wrap nav">
+      <a class="brand" href="."><svg class="mark" viewBox="0 0 212 100" fill="none" stroke="currentColor" stroke-width="28" aria-hidden="true"><path d="M14 100V42a22 22 0 0 1 44 0v58M58 42a22 22 0 0 1 44 0v58M154 100V42a22 22 0 0 1 44 0v58"/></svg><span>Mukul Namagiri</span></a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav-links" id="nav" aria-label="Main">
+        <a href="research/">Research</a>
+        <a href="projects/">Projects</a>
+        <a href="experience/">Experience</a>
+        <a href="writing/">Writing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    
+<div class="wrap home-hero">
+  <svg class="mark" viewBox="0 0 212 100" fill="none" stroke="currentColor" stroke-width="28" aria-hidden="true"><path d="M14 100V42a22 22 0 0 1 44 0v58M58 42a22 22 0 0 1 44 0v58M154 100V42a22 22 0 0 1 44 0v58"/></svg>
+  <div class="lead-grid">
+    <div class="lead">
+      <h1>Mukul Namagiri</h1>
+      <p>I’m an AI engineer. I test ways to catch harmful actions by coding agents, replicate interpretability papers, and write about AI safety and governance.</p>
+      <p class="links"><a href="assets/Mukul_Namagiri_CV.pdf">Download CV</a><a href="https://github.com/Mukullight" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/mukul-namagiri-434427190/" target="_blank" rel="noopener">LinkedIn</a></p>
+    </div>
+    <div class="cols cols-2">
+      
+      <article class="col">
+  
+  <h2 class="col-t"><a href="https://side-task-arena.vercel.app/" target="_blank" rel="noopener">Side-task arena</a></h2>
+  <p>A coding agent works on normal tickets in sandboxed repositories. I slip harmful actions into copies of its sessions and measure which ones each monitor stops.</p>
+  <p class="more" aria-hidden="true"><a href="https://side-task-arena.vercel.app/" tabindex="-1" target="_blank" rel="noopener">Open the dashboard</a></p>
+</article>
+      
+      <article class="col">
+  
+  <h2 class="col-t"><a href="https://watcher-dashboard-inky.vercel.app/" target="_blank" rel="noopener">Watcher test bench</a></h2>
+  <p>Which dangerous agent actions does Apollo Research’s Watcher stop? I send risky and harmless actions through the real program, with open models standing in for its private grader. These are my results, not Apollo’s.</p>
+  <p class="more" aria-hidden="true"><a href="https://watcher-dashboard-inky.vercel.app/" tabindex="-1" target="_blank" rel="noopener">Open the dashboard</a></p>
+</article>
+      
+      <article class="col">
+  
+  <h2 class="col-t"><a href="https://factity.github.io/safe-ai/agenticai.html" target="_blank" rel="noopener">Agentic AI systems</a></h2>
+  <p>Systems that plan, use tools and work beside other systems. How groups of agents cooperate, collude and fail, and how to test, watch and govern them.</p>
+  <p class="more" aria-hidden="true"><a href="https://factity.github.io/safe-ai/agenticai.html" tabindex="-1" target="_blank" rel="noopener">Read the chapter</a></p>
+</article>
+      
+      <article class="col">
+  
+  <h2 class="col-t"><a href="https://monitor-lab-opal.vercel.app/" target="_blank" rel="noopener">Monitor Lab</a></h2>
+  <p>Can a small fine-tuned model watch a coding agent as well as a prompted one, for less? I train an open model on a free Kaggle GPU and compare the two.</p>
+  <p class="more" aria-hidden="true"><a href="https://monitor-lab-opal.vercel.app/" tabindex="-1" target="_blank" rel="noopener">Open the dashboard</a></p>
+</article>
+      
+    </div>
+  </div>
+</div>
+
+  </header>
+
+  
+
+  <main id="main">
+    
+<section class="band tone-deep">
+  <div class="wrap">
+    <h2 class="h2"><a href="research/">Research</a></h2>
+    <div class="cols cols-4">
+      
+      <article class="col">
+  
+  <h3 class="col-t"><a href="https://factity.github.io/endogenous-resist/final.html" target="_blank" rel="noopener">Endogenous steering resistance</a></h3>
+  <p>Measuring and steering an LLM when unrelated activations are induced — and correcting the generations that drift because of them.</p>
+  <p class="more" aria-hidden="true"><a href="https://factity.github.io/endogenous-resist/final.html" tabindex="-1" target="_blank" rel="noopener">Read more</a></p>
+</article>
+      
+      <article class="col">
+  
+  <h3 class="col-t"><a href="https://factity.github.io/interpretability/final.html" target="_blank" rel="noopener">GRAM: modular deployment</a></h3>
+  <p>Replication results for the GRAM approach — one model that can forget on command, built for modular deployment.</p>
+  <p class="more" aria-hidden="true"><a href="https://factity.github.io/interpretability/final.html" tabindex="-1" target="_blank" rel="noopener">Read more</a></p>
+</article>
+      
+      <article class="col">
+  
+  <h3 class="col-t"><a href="https://factity.github.io/commonanity-analysis/graph.html" target="_blank" rel="noopener">EU AI Act × G7 Hiroshima Process</a></h3>
+  <p>An interactive knowledge graph comparing the EU AI Act with the G7 Hiroshima AI Process.</p>
+  <p class="more" aria-hidden="true"><a href="https://factity.github.io/commonanity-analysis/graph.html" tabindex="-1" target="_blank" rel="noopener">Explore the graph</a></p>
+</article>
+      
+      <article class="col">
+  
+  <h3 class="col-t"><a href="https://mukullight.github.io/telugu/Untitled.html" target="_blank" rel="noopener">Superposition in higher dimensions</a></h3>
+  <p>My replication of Anthropic’s toy models of superposition, written in Telugu.</p>
+  <p class="more" aria-hidden="true"><a href="https://mukullight.github.io/telugu/Untitled.html" tabindex="-1" target="_blank" rel="noopener">Read more</a></p>
+</article>
+      
+    </div>
+  </div>
+</section>
+
+<section class="band tone-grey">
+  <div class="wrap">
+    <h2 class="h2"><a href="experience/">Experience</a></h2>
+    <div class="cols cols-5">
+      
+      <article class="col">
+  <p class="meta">Sep 2026 – Present</p>
+  <h3 class="col-t"><a href="experience/#sobha">Sobha Realty</a></h3>
+  <p>Dashboards and CRM tools that give a sales organisation one shared view of its performance.</p>
+  <p class="more" aria-hidden="true"><a href="experience/#sobha" tabindex="-1">AI Engineer</a></p>
+</article>
+      
+      <article class="col">
+  <p class="meta">Sep 2024 – Present</p>
+  <h3 class="col-t"><a href="experience/#factity">Factity</a></h3>
+  <p>Retrieval, evaluation, document AI and forecasting projects, plus conference talks and grant writing.</p>
+  <p class="more" aria-hidden="true"><a href="experience/#factity" tabindex="-1">AI Developer</a></p>
+</article>
+      
+      <article class="col">
+  <p class="meta">Oct 2023 – Sep 2024</p>
+  <h3 class="col-t"><a href="experience/#figg">Figg Wealth</a></h3>
+  <p>Real-time news sentiment for FTSE 100 companies, scored by locally run Llama models.</p>
+  <p class="more" aria-hidden="true"><a href="experience/#figg" tabindex="-1">Quantitative Developer</a></p>
+</article>
+      
+      <article class="col">
+  <p class="meta">Feb 2024 – Apr 2024</p>
+  <h3 class="col-t"><a href="experience/#blockchain">Blockchain Advisors</a></h3>
+  <p>Automated investment reports for 100+ firms, and pipelines that halved data-cleaning time.</p>
+  <p class="more" aria-hidden="true"><a href="experience/#blockchain" tabindex="-1">Software Engineer</a></p>
+</article>
+      
+      <article class="col">
+  <p class="meta">Jul 2021 – Jul 2023</p>
+  <h3 class="col-t"><a href="experience/#bit">Birla Institute of Technology</a></h3>
+  <p>A physics-informed model of population dynamics, and rankings of regions by carbon footprint.</p>
+  <p class="more" aria-hidden="true"><a href="experience/#bit" tabindex="-1">Machine Learning Research Assistant</a></p>
+</article>
+      
+    </div>
+  </div>
+</section>
+
+<section class="band" id="work">
+  <div class="wrap rail">
+    <div class="rail-side">
+      <h2 class="h2">All work</h2>
+      <form class="find" role="search">
+        <label for="find">Search my projects, research, writing and skills</label>
+        <div class="field"><input id="find" type="search" placeholder="agents, RAG, governance" autocomplete="off" spellcheck="false"><button type="reset">Clear</button></div>
+      </form>
+    </div>
+    <div>
+      <h2 class="h2" id="find-title" aria-live="polite" data-default="Projects and papers">Projects and papers</h2>
+      <div class="row row-head" aria-hidden="true"><span>Type</span><span>Title</span><span>Details</span></div>
+      <ul class="rows" id="find-rows">
+        <li class="row">
+  <span class="row-k">Journal article</span>
+  <div class="row-t"><h3><a href="research/#bats">Role of ecosystem services by bats in crop pest management</a></h3><p>A nonlinear model of how bats, crops and insect pests interact.</p></div>
+  <p class="row-d">Discontinuity, Nonlinearity, and Complexity, 2026</p>
+</li>
+        <li class="row">
+  <span class="row-k">Paper</span>
+  <div class="row-t"><h3><a href="research/#smote">Synthetic minority oversampling using a multivariate Gaussian distribution</a></h3><p>A new oversampling strategy for highly imbalanced data.</p></div>
+  <p class="row-d">December 2023</p>
+</li>
+        <li class="row">
+  <span class="row-k">Research project</span>
+  <div class="row-t"><h3><a href="research/#richards">Logistic regression with the Richards curve</a></h3><p>A link function with a learnable shape.</p></div>
+  <p class="row-d">Statistical modelling</p>
+</li>
+        
+        <li class="row">
+  <span class="row-k">Retrieval</span>
+  <div class="row-t"><h3><a href="projects/#rag-engine">RAG engine</a></h3><p>Answers questions from a user’s own documents on a locally run LLM. It weighs how much each document matters and uses OCR to read scans.</p></div>
+  <p class="row-d">LangChain, Ollama, Hugging Face Transformers, Django, OCR</p>
+</li>
+        
+        <li class="row">
+  <span class="row-k">Evaluation</span>
+  <div class="row-t"><h3><a href="projects/#benchmarks-tracker">AI capability benchmarks tracker</a></h3><p>Compares model capabilities across benchmarks over several years, using real data from leading AI labs.</p></div>
+  <p class="row-d">Plotly, Dash, MLflow, SageMaker, scikit-learn</p>
+</li>
+        
+        <li class="row">
+  <span class="row-k">Real-time geospatial analytics</span>
+  <div class="row-t"><h3><a href="projects/#flood-monitoring">Flood monitoring system</a></h3><p>A live dashboard that warns flood stations as conditions change, with interactive GeoJSON maps. Built at Factity for CMCL, in support of the UK Department for Environment, Food & Rural Affairs.</p></div>
+  <p class="row-d">Python, Redis, PostgreSQL, GeoJSON, Render</p>
+</li>
+        
+        <li class="row">
+  <span class="row-k">AI safety data</span>
+  <div class="row-t"><h3><a href="projects/#question-bank">Gamified AI safety question bank</a></h3><p>A question repository where researchers answer AI safety questions in a gamified environment.</p></div>
+  <p class="row-d">Next.js, MongoDB, AWS, Render, NLP</p>
+</li>
+        
+        <li class="row">
+  <span class="row-k">Reinforcement learning</span>
+  <div class="row-t"><h3><a href="projects/#trade-execution">Reinforcement-learning trade execution</a></h3><p>Agents that balance trade execution against price shortfall. I owned the documentation, algorithm and metric assessment.</p></div>
+  <p class="row-d">Python, NumPy, pandas, Plotly, Matplotlib</p>
+</li>
+        
+        <li class="row">
+  <span class="row-k">Document AI</span>
+  <div class="row-t"><h3><a href="projects/#ocr-extraction">OCR data extraction</a></h3><p>Extracts data from raw inputs into a preset format and retrieves the records.</p></div>
+  <p class="row-d">LangChain, Ollama, SageMaker, Rekognition, S3</p>
+</li>
+        
+        <li class="row">
+  <span class="row-k">Forecasting</span>
+  <div class="row-t"><h3><a href="projects/#solar-forecasting">Solar PV energy forecasting</a></h3><p>Predicts the energy solar panels send to storage from environmental metrics.</p></div>
+  <p class="row-d">MLflow, SageMaker, scikit-learn, Python, Redis</p>
+</li>
+        
+        <li class="row">
+  <span class="row-k">Social network</span>
+  <div class="row-t"><h3><a href="projects/#orange">Orange</a></h3><p>A social network where people hold conversations, share facts and fact-check each other, with Mistral AI improving interaction and accuracy.</p></div>
+  <p class="row-d">Mistral AI</p>
+</li>
+        
+        <li class="row">
+  <span class="row-k">Python library</span>
+  <div class="row-t"><h3><a href="projects/#nullval">NullVal</a></h3><p>Methods for handling null values and outliers, with numerical techniques that choose the right replacement values for your dataframe.</p></div>
+  <p class="row-d">Python</p>
+</li>
+        
+        <li class="row">
+  <span class="row-k">Mobile app</span>
+  <div class="row-t"><h3><a href="projects/#book-explorer">Book Explorer</a></h3><p>Browse bestsellers or search any title through the Google Books API. Runs on Android, iOS and the web, with no API key needed.</p></div>
+  <p class="row-d">React Native, Expo, TypeScript, NativeWind, Google Books API</p>
+</li>
+        
+        <li class="row">
+  <span class="row-k">Interpretability</span>
+  <div class="row-t"><h3><a href="projects/#tokviz">TokViz</a></h3><p>Shows how different language models tokenise the same text, side by side, with tokens colour-coded by their properties.</p></div>
+  <p class="row-d">Next.js, React, Transformers, Python, LLM APIs</p>
+</li>
+        
+        <li class="row">
+  <span class="row-k">Recommendation</span>
+  <div class="row-t"><h3><a href="projects/#recommender">Hybrid recommender</a></h3><p>Movie recommendations that combine collaborative and content-based filtering, and learn from interactions in real time.</p></div>
+  <p class="row-d">Collaborative filtering, Content-based filtering</p>
+</li>
+        
+        <li class="row">
+  <span class="row-k">Persona modelling</span>
+  <div class="row-t"><h3><a href="projects/#character-ai">Character AI</a></h3><p>Replies in the voice of Dostoevsky’s characters, trained on a corpus of his texts.</p></div>
+  <p class="row-d">NLP, Style modelling</p>
+</li>
+        
+        
+        <li class="row" data-extra>
+  <span class="row-k">Mechanistic interpretability</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/endogenous-resist/final.html" target="_blank" rel="noopener">Endogenous steering resistance</a></h3><p>Measuring and steering an LLM when unrelated activations are induced — and correcting the generations that drift because of them.</p></div>
+  <p class="row-d">Research</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Paper replication</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/interpretability/final.html" target="_blank" rel="noopener">GRAM: modular deployment</a></h3><p>Replication results for the GRAM approach — one model that can forget on command, built for modular deployment.</p></div>
+  <p class="row-d">Research</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">AI governance</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/commonanity-analysis/graph.html" target="_blank" rel="noopener">EU AI Act × G7 Hiroshima Process</a></h3><p>An interactive knowledge graph comparing the EU AI Act with the G7 Hiroshima AI Process.</p></div>
+  <p class="row-d">Research</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Paper replication</span>
+  <div class="row-t"><h3><a href="https://mukullight.github.io/telugu/Untitled.html" target="_blank" rel="noopener">Superposition in higher dimensions</a></h3><p>My replication of Anthropic’s toy models of superposition, written in Telugu.</p></div>
+  <p class="row-d">Research</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Toy model</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/valuesdegeneration/model.html" target="_blank" rel="noopener">Model collapse and creativity</a></h3><p>A simple dynamical model of what happens to fringe ideas and human values as the internet fills up with AI-generated text.</p></div>
+  <p class="row-d">Research</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Fine-tuning</span>
+  <div class="row-t"><h3><a href="https://monitor-lab-opal.vercel.app/" target="_blank" rel="noopener">Monitor Lab</a></h3><p>Can a small fine-tuned model watch a coding agent as well as a prompted one, for less? I train an open model on a free Kaggle GPU and compare the two.</p></div>
+  <p class="row-d">Dashboards</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Red-teaming</span>
+  <div class="row-t"><h3><a href="https://watcher-dashboard-inky.vercel.app/" target="_blank" rel="noopener">Watcher test bench</a></h3><p>Which dangerous agent actions does Apollo Research’s Watcher stop? I send risky and harmless actions through the real program, with open models standing in for its private grader. These are my results, not Apollo’s.</p></div>
+  <p class="row-d">Dashboards</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Hierarchical monitoring</span>
+  <div class="row-t"><h3><a href="https://security-cascade.vercel.app/" target="_blank" rel="noopener">Security cascade</a></h3><p>Cheap checks first, expensive ones only where they’re needed. Fast pattern monitors read every file an agent writes, and bigger models look only at what gets flagged. The results so far cover the fast monitors.</p></div>
+  <p class="row-d">Dashboards</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Control setting</span>
+  <div class="row-t"><h3><a href="https://side-task-arena.vercel.app/" target="_blank" rel="noopener">Side-task arena</a></h3><p>A coding agent works on normal tickets in sandboxed repositories. I slip harmful actions into copies of its sessions and measure which ones each monitor stops.</p></div>
+  <p class="row-d">Dashboards</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Deep dive</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/safe-ai/interp_test" target="_blank" rel="noopener">Inside the transformer</a></h3><p>The internals of the transformer model, layer by layer.</p></div>
+  <p class="row-d">Foundations</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Learning theory</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/safe-ai/APPEN/ml.html" target="_blank" rel="noopener">ML through statistical learning theory</a></h3><p>Machine learning from a statistical-learning-theory perspective, with rigorous proofs, corollaries and definitions.</p></div>
+  <p class="row-d">Foundations</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Mathematics</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/safe-ai/APPEN/Linearalgebra.html" target="_blank" rel="noopener">Linear algebra</a></h3><p>Core linear-algebra concepts and theory for machine learning.</p></div>
+  <p class="row-d">Foundations</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Mathematics</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/safe-ai/APPEN/%20Calculus.html" target="_blank" rel="noopener">Calculus</a></h3><p>Limits, derivatives and the calculus that powers optimisation.</p></div>
+  <p class="row-d">Foundations</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Mathematics</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/safe-ai/APPEN/stats.html" target="_blank" rel="noopener">Probability & statistics</a></h3><p>Probability and statistics foundations for ML practitioners.</p></div>
+  <p class="row-d">Foundations</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Adaptation</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/safe-ai/APPEN/REINFORCMENT.html" target="_blank" rel="noopener">Reinforcement learning</a></h3><p>Reinforcement learning adapted from another language into a new, more interactive format.</p></div>
+  <p class="row-d">Foundations</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Robustness</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/fairness/draftnormal" target="_blank" rel="noopener">Constraining weight vectors</a></h3><p>Techniques that constrain weight vectors to tackle vanishing and exploding gradients and improve robustness to inputs.</p></div>
+  <p class="row-d">Techniques</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Interpretability</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/fairness/bloxt" target="_blank" rel="noopener">How AI thinks, fast & slow</a></h3><p>Why we should look at model internals through chain of thought — and the concepts around it.</p></div>
+  <p class="row-d">Techniques</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">AI policy</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/fairness/blogdragon" target="_blank" rel="noopener">How to grow AI?</a></h3><p>Scaling policies — and how human progress with AI should actually happen.</p></div>
+  <p class="row-d">Essays</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Futures</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/fairness/diplomacy" target="_blank" rel="noopener">AI diplomacy</a></h3><p>A futuristic take on economics: why the currency of the future may be model weights.</p></div>
+  <p class="row-d">Essays</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Perspective</span>
+  <div class="row-t"><h3><a href="https://factapp-ea1z.onrender.com/blog" target="_blank" rel="noopener">Agents: the age of action</a></h3><p>My perspective on agentic AI technology and where it is heading.</p></div>
+  <p class="row-d">Essays</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Thought experiment</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/fairness/1984" target="_blank" rel="noopener">1984: first contact</a></h3><p>A thought experiment on the human psyche — and how an AGI’s first contact with humans might unfold.</p></div>
+  <p class="row-d">Essays</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Thought experiment</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/fairness/dys" target="_blank" rel="noopener">Shadow mind</a></h3><p>The duality of mind: stepping into the shoes of a sinister AI and a saintly one to see how different minds respond.</p></div>
+  <p class="row-d">Essays</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Risk</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/fairness/fallout" target="_blank" rel="noopener">Nuclear · cyber · biological</a></h3><p>Studying past human mishaps — nuclear, biological and cyber — to plan for future AI incidents.</p></div>
+  <p class="row-d">Essays</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Governance</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/fairness/questions" target="_blank" rel="noopener">AI safety: a precipice</a></h3><p>Questions lead to answers — key open questions in AI safety and governance.</p></div>
+  <p class="row-d">Essays</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Satire</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/fairness/" target="_blank" rel="noopener">The unfair observer</a></h3><p>A satirical take on the unfairness baked into AI training data.</p></div>
+  <p class="row-d">Essays</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Perspective</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/incident/ai-safety.html" target="_blank" rel="noopener">Why AI safety matters</a></h3><p>Why people smirk when AI safety comes up, and why I think they shouldn’t.</p></div>
+  <p class="row-d">Essays</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Reflection</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/incident/king-and-golem-reflection.html" target="_blank" rel="noopener">The king and the golem</a></h3><p>A reflection on Richard Ngo’s short story: can a golem ever be loyal, and are we the ones to ask it?</p></div>
+  <p class="row-d">Essays</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Perspective</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/fairness/news" target="_blank" rel="noopener">From first principles to singularity</a></h3><p>An old-style newspaper on the AI singularity, agency and a few unexplored ideas.</p></div>
+  <p class="row-d">Essays</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Short story</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/fairness/humans" target="_blank" rel="noopener">Only humans can do it</a></h3><p>A funny little story about human misery and naivety.</p></div>
+  <p class="row-d">Essays</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Notes</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/NOTES/blogforbloggers.html" target="_blank" rel="noopener">Lessons from a loser</a></h3><p>What I learned from a few months of blogging, in a world filling up with AI-generated content.</p></div>
+  <p class="row-d">Essays</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Book · Draft</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/safe-ai/" target="_blank" rel="noopener">Building Safe Superintelligence</a></h3><p>My open draft of a book on AI risk, safety and governance, published with Factity. Eight chapters and thirteen appendices so far, and I’m still revising them.</p></div>
+  <p class="row-d">In progress</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Chapter 1 · Rogue AI</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/safe-ai/aiasathreat.html" target="_blank" rel="noopener">AI as a threat</a></h3><p>The pure threat from AI as an entity in itself — rather than through human intervention.</p></div>
+  <p class="row-d">In progress</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Chapter 2 · Society</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/safe-ai/humanmisery.html" target="_blank" rel="noopener">Human misery</a></h3><p>How people, using AI or neglecting it, could make human life worse. What history teaches, which threats AI really changes, and how institutions and power give way.</p></div>
+  <p class="row-d">In progress</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Chapter 3 · Capabilities</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/safe-ai/scalinglaws.html" target="_blank" rel="noopener">Scaling laws and singularity</a></h3><p>What happens when you keep making models bigger, whether progress could feed on itself, whether a machine could feel, and what the world might look like afterwards.</p></div>
+  <p class="row-d">In progress</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Chapter 4 · Agents</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/safe-ai/agenticai.html" target="_blank" rel="noopener">Agentic AI systems</a></h3><p>Systems that plan, use tools and work beside other systems. How groups of agents cooperate, collude and fail, and how to test, watch and govern them.</p></div>
+  <p class="row-d">In progress</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Chapter 5 · Alignment</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/safe-ai/safeaiandevaluation.html" target="_blank" rel="noopener">Safe AI and evaluation</a></h3><p>The technical core of the book: teaching a model what we want, checking what it learned, looking inside it, and staying in control when the checks fail.</p></div>
+  <p class="row-d">In progress</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Chapter 6 · Policy</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/safe-ai/aigovernance.html" target="_blank" rel="noopener">AI governance</a></h3><p>Who makes the rules, what the rules say, and whether they bite. Standards, laws, company boards, treaties and compute.</p></div>
+  <p class="row-d">In progress</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Chapter 7 · Economics and law</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/safe-ai/aieconomics.html" target="_blank" rel="noopener">AI economics, law and ethics</a></h3><p>What we owe each other, who pays when a machine causes harm, what happens to work and wealth, and why Asimov’s three laws were written to fail.</p></div>
+  <p class="row-d">In progress</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Chapter 8 · Geopolitics</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/safe-ai/aidiplomacy.html" target="_blank" rel="noopener">AI diplomacy and democracy</a></h3><p>How AI changes voting, persuasion, supply chains and science, and what it means to send minds, ours or built ones, away from Earth.</p></div>
+  <p class="row-d">In progress</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Interpretability</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/safe-ai/interp" target="_blank" rel="noopener">Understanding the internals of AI models</a></h3><p>A growing guide to interpretability and what happens inside models.</p></div>
+  <p class="row-d">In progress</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">AI governance</span>
+  <div class="row-t"><h3><a href="https://factity.github.io/nuclear/draft.html" target="_blank" rel="noopener">Making the world a better place</a></h3><p>Notes on ideology, the Cold War and the founding of the IAEA, read as a case study for AI governance.</p></div>
+  <p class="row-d">In progress</p>
+</li>
+        
+        
+        <li class="row" data-extra>
+  <span class="row-k">Role</span>
+  <div class="row-t"><h3><a href="experience/#sobha">AI Engineer, Sobha Realty</a></h3><p>Dashboards and CRM tools that give a sales organisation one shared view of its performance.</p></div>
+  <p class="row-d">Sep 2026 – Present</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Role</span>
+  <div class="row-t"><h3><a href="experience/#factity">AI Developer, Factity</a></h3><p>Retrieval, evaluation, document AI and forecasting projects, plus conference talks and grant writing.</p></div>
+  <p class="row-d">Sep 2024 – Present</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Role</span>
+  <div class="row-t"><h3><a href="experience/#figg">Quantitative Developer, Figg Wealth</a></h3><p>Real-time news sentiment for FTSE 100 companies, scored by locally run Llama models.</p></div>
+  <p class="row-d">Oct 2023 – Sep 2024</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Role</span>
+  <div class="row-t"><h3><a href="experience/#blockchain">Software Engineer, Blockchain Advisors</a></h3><p>Automated investment reports for 100+ firms, and pipelines that halved data-cleaning time.</p></div>
+  <p class="row-d">Feb 2024 – Apr 2024</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Role</span>
+  <div class="row-t"><h3><a href="experience/#bit">Machine Learning Research Assistant, Birla Institute of Technology</a></h3><p>A physics-informed model of population dynamics, and rankings of regions by carbon footprint.</p></div>
+  <p class="row-d">Jul 2021 – Jul 2023</p>
+</li>
+        
+        
+        <li class="row" data-extra>
+  <span class="row-k">Skills</span>
+  <div class="row-t"><h3><a href="skills/#engineering">Programming languages</a></h3><p>Python, TypeScript, JavaScript, Java, C#, C, SQL, Cypher, HTML, CSS, LaTeX</p></div>
+  <p class="row-d">Engineering</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Skills</span>
+  <div class="row-t"><h3><a href="skills/#engineering">Machine learning</a></h3><p>PyTorch, TensorFlow, scikit-learn, spaCy, Hugging Face</p></div>
+  <p class="row-d">Engineering</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Skills</span>
+  <div class="row-t"><h3><a href="skills/#engineering">Databases</a></h3><p>PostgreSQL, MySQL, MongoDB, Chroma, SQLite, Neo4j, Redis, DuckDB</p></div>
+  <p class="row-d">Engineering</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Skills</span>
+  <div class="row-t"><h3><a href="skills/#engineering">MLOps frameworks</a></h3><p>Kubeflow, MLflow, Airflow, DVC, Docker, Kubernetes, OpenShift, AWS SageMaker, Databricks</p></div>
+  <p class="row-d">Engineering</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Skills</span>
+  <div class="row-t"><h3><a href="skills/#engineering">Cloud & architecture</a></h3><p>AWS, Google Cloud, Alibaba Cloud, IBM Cloud, Linux, Load balancing, Horizontal & vertical scaling, Sharding, Replication, Idempotency, Cloud-native security, Distributed computing</p></div>
+  <p class="row-d">Engineering</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Skills</span>
+  <div class="row-t"><h3><a href="skills/#business">Technical sales</a></h3><p>Solution selling, Discovery & requirements, Product demos, POC design & delivery, RFP/RFI & security questionnaires, Technical objection handling, Competitive positioning, Value-based selling, Pre-sales solution architecture</p></div>
+  <p class="row-d">Sales & customer engagement</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Skills</span>
+  <div class="row-t"><h3><a href="skills/#business">Customer engagement</a></h3><p>Executive presentations, Technical workshops, Stakeholder management, Customer onboarding, Webinars & conference talks, Technical writing, Cross-functional collaboration, Event management</p></div>
+  <p class="row-d">Sales & customer engagement</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Skills</span>
+  <div class="row-t"><h3><a href="skills/#ai-safety">AI governance & compliance</a></h3><p>NIST AI RMF, EU AI Act, ISO/IEC 42001, OWASP LLM Top-10, MITRE ATLAS, SaferAI Framework</p></div>
+  <p class="row-d">AI safety</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Skills</span>
+  <div class="row-t"><h3><a href="skills/#ai-safety">AI security & guardrails</a></h3><p>Garak, PyRIT, Promptfoo, Giskard, DeepEval, LLM Guard, Guardrails AI, NeMo Guardrails, Bedrock Guardrails, Rebuff, HarmBench, ART</p></div>
+  <p class="row-d">AI safety</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Skills</span>
+  <div class="row-t"><h3><a href="skills/#ai-safety">AI evaluation & monitoring</a></h3><p>Inspect, lm-evaluation-harness, HELM, Langfuse, Arize Phoenix, WhyLabs, Weights & Biases, Evidently AI</p></div>
+  <p class="row-d">AI safety</p>
+</li>
+        
+        <li class="row" data-extra>
+  <span class="row-k">Skills</span>
+  <div class="row-t"><h3><a href="skills/#ai-safety">Explainability & alignment</a></h3><p>SHAP, LIME, Captum, InterpretML, TransformerLens, SAELens, RLHF, DPO, Constitutional AI, TRL</p></div>
+  <p class="row-d">AI safety</p>
+</li>
+        
+      </ul>
+      <p class="none" id="find-none" hidden>Nothing matches that. Try a single word, such as “agents” or “Django”.</p>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="foot" id="contact">
+    <div class="wrap">
+      <div class="foot-top">
+        <svg class="mark" viewBox="0 0 212 100" fill="none" stroke="currentColor" stroke-width="28" aria-hidden="true"><path d="M14 100V42a22 22 0 0 1 44 0v58M58 42a22 22 0 0 1 44 0v58M154 100V42a22 22 0 0 1 44 0v58"/></svg>
+        <div>
+          <h2>Get in touch</h2>
+          <a class="mail" href="mailto:mukul.namagiri.pm@gmail.com"><span>mukul.namagiri.pm@gmail.com</span><span class="mail-go">Send an email</span></a>
+        </div>
+      </div>
+      <div class="foot-nav">
+        <nav aria-label="Footer">
+          <a href="research/">Research</a><a href="projects/">Projects</a><a href="experience/">Experience</a><a href="writing/">Writing</a><a href="skills/">Skills</a><a href="bookshelf/">Bookshelf</a>
+        </nav>
+        <nav aria-label="Profiles">
+          <a href="assets/Mukul_Namagiri_CV.pdf">CV (PDF)</a>
+          <a href="https://github.com/Mukullight" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/mukul-namagiri-434427190/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://x.com/MNamagiri66052" target="_blank" rel="noopener">X</a>
+        </nav>
+      </div>
+      <div class="foot-base">
+        <p>Nellore, Andhra Pradesh, India<br><a href="tel:+919550121741">+91 95501 21741</a></p>
+        <p>© 2026 Mukul Namagiri. This is a personal site. Its design is inspired by the Cooperative AI Foundation’s website; it is not affiliated with or endorsed by the foundation.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/site.js?v=20261227151728" defer></script>
+</body>
+</html>
