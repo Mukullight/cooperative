@@ -1,0 +1,73 @@
+{% extends "main.html" %}
+{% import "partials/macros.html" as m with context %}
+{% block content %}
+<section class="band" id="work">
+  <div class="wrap">
+    <h2 class="h2">Work</h2>
+    {% for r in data.experience.roles %}
+    <article class="role" id="{{ r.id }}">
+      <div class="role-side">
+        <span class="logo"><img src="{{ ('images/logos/' ~ r.logo) | url }}" alt="" loading="lazy"></span>
+        <p><strong>{{ r.org }}</strong><br>{{ r.when }}<br>{{ r.place }}{% if r.note %}<br>{{ r.note }}{% endif %}</p>
+      </div>
+      <div class="role-main">
+        <h3 class="role-t">{{ r.title }}</h3>
+        {% if r.text %}<p class="role-text">{{ r.text }}</p>{% endif %}
+        <dl class="points">
+          {% if r.projects %}{% for p in data.projects if p.org == r.projects %}
+          <div><dt><a href="{{ ('projects/#' ~ p.id) | url }}">{{ p.title }}</a></dt><dd>{{ p.result }}</dd></div>
+          {% endfor %}{% endif %}
+          {% for p in r.points %}<div><dt>{{ p[0] }}</dt><dd>{{ p[1] }}</dd></div>
+          {% endfor %}
+        </dl>
+        {% if r.links %}{{ m.links(r.links) }}{% endif %}
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="band tone-grey" id="practice">
+  <div class="wrap">
+    <h2 class="h2">How I work</h2>
+    <div class="cols cols-half">
+      <figure class="build"><div class="panel">{% include "partials/training.svg.html" %}</div>
+        <figcaption><h3 class="col-t">Training developers</h3><p>I take projects from scoping through budgets, approvals and schedules, and I bring developers up to speed on the same steps. I run meetings and stand-ups, adjust the plan when requirements change, and look after access controls. I have also trained developers to build an API and a dashboard, and on good security principles for Azure.</p></figcaption></figure>
+      <figure class="build" style="--step:.55s"><div class="panel">{% include "partials/architecture.svg.html" %}</div>
+        <figcaption><h3 class="col-t">Architecting software</h3><p>I have built architectures for each of these systems, from sales analytics at Sobha Realty to flood monitoring for CMCL. The knowledge graphs cover law codes, the fine-tuning work includes GRAM and ESR models, and the physics-informed model uses parallel processing. For internal tools, I also looked at budgets and worked with vendors and suppliers.</p></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="education">
+  <div class="wrap">
+    <h2 class="h2">Education</h2>
+    <div class="cols cols-half">
+      {% for e in data.experience.education %}
+      <article class="col"><p class="meta">{{ e.when }}</p><h3 class="col-t">{{ e.title }}</h3><p><strong>{{ e.org }}</strong>, {{ e.place }}<br>{{ e.grade }}</p><p>{{ e.courses }}.</p></article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band ruled" id="awards">
+  <div class="wrap rail">
+    <div class="rail-side"><h2 class="h2">Awards</h2></div>
+    <ul class="rows">
+      {% for a in data.experience.awards %}{{ m.row(a[0], a[1], '', a[2]) }}
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="band tone-deep" id="volunteering">
+  <div class="wrap">
+    <h2 class="h2">Volunteering</h2>
+    <div class="cols cols-3">
+      {% for v in data.experience.volunteering %}
+      <article class="col"><p class="meta">{{ v.when }}</p><h3 class="col-t">{{ v.org }}</h3><p><strong>{{ v.title }}</strong>, {{ v.place }}</p><p>{{ v.text }}</p></article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock %}

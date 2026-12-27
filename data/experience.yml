@@ -1,0 +1,104 @@
+# The Experience page. `summary` is the short version used on the home page.
+
+roles:
+  - id: sobha
+    when: Sep 2026 – Present
+    org: Sobha Realty
+    place: Hyderabad, India
+    title: AI Engineer
+    logo: sobha-realty.svg
+    summary: Dashboards and CRM tools that give a sales organisation one shared view of its performance.
+    text: I build internal AI and analytics tools that give the sales organisation a clear, shared view of performance.
+    points:
+      - [Sales analytics dashboard, "Streamlines sales analytics, identifies bottlenecks and brings transparency across the organisation."]
+      - [CRM and sales tooling, "Custom internal tools across CRM, sales funnels and customer demographic data, improving daily and monthly tracking of sales and team performance."]
+  - id: factity
+    when: Sep 2024 – Present
+    org: Factity
+    place: Milton Keynes, UK
+    title: AI Developer
+    note: Independent contractor
+    logo: Fact-ity.png
+    summary: Retrieval, evaluation, document AI and forecasting projects, plus conference talks and grant writing.
+    text: Factity is a non-profit AI safety platform. I built its landing page and backend, and work on projects across retrieval, evaluation, document AI, finance and energy forecasting.
+    projects: Factity
+    points:
+      - [Speaking and writing, "Conference talks on agentic capabilities, interpretability, fine-tuning and tokenisation. Documentation sites on prompting, LoRA, interpretability and agents. Research proposals, grants and bids."]
+    links:
+      - [Open Factity, "https://factapp-ea1z.onrender.com/"]
+  - id: figg
+    when: Oct 2023 – Sep 2024
+    org: Figg Wealth
+    place: Birmingham, UK
+    title: Quantitative Developer
+    logo: figg.jpeg
+    summary: Real-time news sentiment for FTSE 100 companies, scored by locally run Llama models.
+    text: I built NLP dashboards on local AI models (Llama Stack) that turn streamed financial news into real-time sentiment for FTSE 100 companies.
+    points:
+      - [Streaming news pipeline, "Brought FinNews, NewsAPI and Yahoo Finance into one time-streamed pipeline, with a polarity score for each FTSE 100 company."]
+      - [Portfolio manager interface, "An interactive Plotly and Dash interface across sectors, time frames and sentiment thresholds."]
+      - [Event detection, "Automated extraction and summarisation that flags polarity shifts on market-moving events."]
+      - [Risk clustering, "A machine learning dashboard that clusters FTSE 100 companies by risk profile."]
+      - [Stakeholders, "Managed stakeholder relationships to keep the work aligned with their goals."]
+  - id: blockchain
+    when: Feb 2024 – Apr 2024
+    org: Blockchain Advisors
+    place: Steam House, Birmingham, UK
+    title: Software Engineer
+    note: Think tank
+    logo: blockchain.png
+    summary: Automated investment reports for 100+ firms, and pipelines that halved data-cleaning time.
+    points:
+      - [Report automation, "Automated document generation, producing investment reports for 100+ potential investment firms across the EU and UK."]
+      - [Data cleaning, "ETL pipelines that cut cleaning time by 50%."]
+      - [Local LLMs, "Prototyped locally run LLMs with Ollama and LangChain."]
+  - id: bit
+    when: Jul 2021 – Jul 2023
+    org: Birla Institute of Technology
+    place: Ranchi, India
+    title: Machine Learning Research Assistant
+    logo: bit.png
+    summary: A physics-informed model of population dynamics, and rankings of regions by carbon footprint.
+    points:
+      - [Physics-informed machine learning, "A model that simulates population dynamics, tuned with non-linear optimisation, with analysis of the boundedness, stability and sensitivity of its solutions."]
+      - [Decision models, "Multi-criteria decision-making models that rank regions by carbon footprint."]
+
+education:
+  - when: Sep 2023 – Jan 2024
+    title: MSc Artificial Intelligence
+    org: Birmingham City University
+    place: Birmingham, UK
+    grade: Merit
+    logo: bcu.jpg
+    courses: Python, applied AI, AI safety, machine learning, FinTech, risk and portfolio management
+  - when: Jul 2020 – Jun 2023
+    title: BSc Mathematics and Computer Science
+    org: Birla Institute of Technology
+    place: Ranchi, India
+    grade: GPA 9.0
+    logo: bit.png
+    courses: Operating systems, data structures and algorithms, DBMS and networking, mathematical analysis and algebra
+
+volunteering:
+  - when: 2025 – Present
+    org: Saint Francis Hospice
+    title: Charity volunteer
+    place: London, UK
+    text: Charity shop work that raises funds for hospice care and community outreach.
+  - when: 2020 – Present
+    org: Society for Data Science
+    title: Volunteer educator
+    place: Ranchi, India
+    text: I organise technical events, teach junior developers and lead several non-profit open-source projects.
+  - when: "2022"
+    org: Indian Mathematical Society
+    title: Lecturer and coordinator
+    place: India
+    text: Taught supervised learning (loss functions) and coordinated scheduling, the website, events and volunteers.
+
+awards:
+  - [Winner, ELAN Hackathon, "Office for Students and IBM, UK"]
+  - [Scholarship, Postgraduate Data Science Scholarship, "Office for Students, UK"]
+  - [Selected, "Mathematics Training and Talent Search programme, Level 1", IIT Madras]
+  - [Certificate, AI Explainability 360 for AI and ML, IBM]
+  - [Certificate, Python for Data Science and Algorithms, GeeksforGeeks]

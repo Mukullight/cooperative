@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  {%- set home = page.is_homepage %}
+  {%- set title = config.site_name if home else page.title ~ ' · ' ~ config.site_name %}
+  {%- set stamp = build_date_utc.strftime('%Y%m%d%H%M%S') %}
+  {%- set tone = page.meta.tone or 'white' %}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }}</title>
+  <meta name="description" content="{{ config.site_description }}">
+  <meta name="author" content="{{ config.site_author }}">
+  <meta name="theme-color" content="{{ {'green': '#00dc96', 'deep': '#0f2b28', 'mint': '#a5fed6', 'grey': '#e4e8eb'}.get(tone, '#fcfcfc') }}">
+  <link rel="canonical" href="{{ page.canonical_url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ title }}">
+  <meta property="og:description" content="{{ config.site_description }}">
+  <meta property="og:url" content="{{ page.canonical_url }}">
+  <meta property="og:image" content="{{ config.site_url }}assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta property="og:image:alt" content="Mukul Namagiri, AI engineer">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="{{ 'assets/favicon.svg' | url }}">
+  <link rel="preload" href="{{ 'assets/fonts/instrument-sans-latin.woff2' | url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ 'assets/site.css' | url }}?v={{ stamp }}">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top tone-{{ tone }}" id="top">
+    <div class="wrap nav">
+      <a class="brand" href="{{ nav.homepage.url | url }}">{% include "partials/mark.svg.html" %}<span>Mukul Namagiri</span></a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav-links" id="nav" aria-label="Main">
+        {% for item in nav.items[1:5] %}<a href="{{ item.url | url }}"{% if item.active %} aria-current="page"{% endif %}>{{ item.title }}</a>
+        {% endfor %}<a href="#contact">Contact</a>
+      </nav>
+    </div>
+    {% block hero %}
+    <div class="wrap page-title"><h1>{{ page.meta.heading }}</h1></div>
+    {% endblock %}
+  </header>
+
+  {% if page.meta.sections %}
+  <nav class="wrap subnav" aria-label="On this page">
+    {% for id, name in page.meta.sections.items() %}<a href="#{{ id }}">{{ name }}</a>{% endfor %}
+  </nav>
+  {% endif %}
+
+  <main id="main">
+    {% block content %}{{ page.content }}{% endblock %}
+  </main>
+
+  <footer class="foot" id="contact">
+    <div class="wrap">
+      <div class="foot-top">
+        {% include "partials/mark.svg.html" %}
+        <div>
+          <h2>Get in touch</h2>
+          <a class="mail" href="mailto:{{ config.extra.email }}"><span>{{ config.extra.email }}</span><span class="mail-go">Send an email</span></a>
+        </div>
+      </div>
+      <div class="foot-nav">
+        <nav aria-label="Footer">
+          {% for item in nav.items[1:] %}<a href="{{ item.url | url }}">{{ item.title }}</a>{% endfor %}
+        </nav>
+        <nav aria-label="Profiles">
+          <a href="{{ config.extra.cv | url }}">CV (PDF)</a>
+          <a href="{{ config.extra.github }}" target="_blank" rel="noopener">GitHub</a>
+          <a href="{{ config.extra.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="{{ config.extra.x }}" target="_blank" rel="noopener">X</a>
+        </nav>
+      </div>
+      <div class="foot-base">
+        <p>{{ config.extra.location }}<br><a href="tel:{{ config.extra.phone | replace(' ', '') }}">{{ config.extra.phone }}</a></p>
+        <p>© {{ build_date_utc.strftime('%Y') }} Mukul Namagiri. This is a personal site. Its design is inspired by the Cooperative AI Foundation’s website; it is not affiliated with or endorsed by the foundation.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="{{ 'assets/site.js' | url }}?v={{ stamp }}" defer></script>
+</body>
+</html>

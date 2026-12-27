@@ -1,0 +1,39 @@
+site_name: Mukul Namagiri
+site_description: Portfolio of Mukul Namagiri, AI engineer. Agent monitoring, interpretability, AI governance and applied machine learning.
+site_author: Mukul Namagiri
+# Change this to the address you publish at. The link previews (Open Graph) use it.
+site_url: https://mukullight.github.io/cooperative/
+use_directory_urls: true
+
+theme:
+  name: null
+  custom_dir: theme
+
+hooks:
+  - hooks.py        # loads data/*.yml for the templates
+watch:
+  - theme
+  - data
+plugins: []
+
+markdown_extensions:
+  - attr_list
+  - md_in_html
+
+extra:
+  email: mukul.namagiri.pm@gmail.com
+  phone: "+91 95501 21741"
+  location: Nellore, Andhra Pradesh, India
+  cv: assets/Mukul_Namagiri_CV.pdf
+  github: https://github.com/Mukullight
+  linkedin: https://www.linkedin.com/in/mukul-namagiri-434427190/
+  x: https://x.com/MNamagiri66052
+
+nav:
+  - Home: index.md
+  - Research: research.md
+  - Projects: projects.md
+  - Experience: experience.md
+  - Writing: writing.md
+  - Skills: skills.md
+  - Bookshelf: bookshelf.md

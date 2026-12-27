@@ -1,0 +1,112 @@
+# The Projects page, the Factity section of Experience, and the "All work" table on the home page.
+# `image` (docs/images/projects/) is optional: projects with one get a large card, the rest a table row.
+# `result` is the line shown on the Experience page for work done at Factity.
+
+- id: rag-engine
+  title: RAG engine
+  type: Retrieval
+  org: Factity
+  text: Answers questions from a user’s own documents on a locally run LLM. It weighs how much each document matters and uses OCR to read scans.
+  result: Topic-specific answers from private documents, on a locally run model.
+  stack: [LangChain, Ollama, Hugging Face Transformers, Django, OCR, SageMaker, Amazon S3, Google Cloud Storage]
+
+- id: benchmarks-tracker
+  title: AI capability benchmarks tracker
+  type: Evaluation
+  org: Factity
+  text: Compares model capabilities across benchmarks over several years, using real data from leading AI labs.
+  result: 2,827 records across 40 benchmarks and 33 capabilities, in one comparison tool.
+  stack: [Plotly, Dash, MLflow, SageMaker, scikit-learn, Flask]
+
+- id: flood-monitoring
+  title: Flood monitoring system
+  type: Real-time geospatial analytics
+  org: Factity
+  image: flood.jpg
+  alt: The flood dashboard, with a station picker on the left and a live map of stations on the right
+  text: A live dashboard that warns flood stations as conditions change, with interactive GeoJSON maps. Built at Factity for CMCL, in support of the UK Department for Environment, Food & Rural Affairs.
+  result: A live dashboard with immediate station alerts, built for CMCL in support of Defra.
+  stack: [Python, Redis, PostgreSQL, GeoJSON, Render, Git CI/CD]
+  links:
+    - [Open the live app, "https://cmcl.onrender.com/"]
+    - [Watch the demo, "https://www.linkedin.com/posts/mukul-namagiri-434427190_floodmonitoring-realtimeanalytics-defra-activity-7307723740283322369-v2I9"]
+
+- id: question-bank
+  title: Gamified AI safety question bank
+  type: AI safety data
+  org: Factity
+  text: A question repository where researchers answer AI safety questions in a gamified environment.
+  result: An open-source set of key questions on security and defence, model understanding, oversight and control, and risk assessment.
+  stack: [Next.js, MongoDB, AWS, Render, NLP, Sentry]
+
+- id: trade-execution
+  title: Reinforcement-learning trade execution
+  type: Reinforcement learning
+  org: Factity
+  text: Agents that balance trade execution against price shortfall. I owned the documentation, algorithm and metric assessment.
+  result: Agentic execution strategies that beat TWAP and VWAP baselines.
+  stack: [Python, NumPy, pandas, Plotly, Matplotlib, Flask, Redis]
+
+- id: ocr-extraction
+  title: OCR data extraction
+  type: Document AI
+  org: Factity
+  text: Extracts data from raw inputs into a preset format and retrieves the records.
+  result: Reads text from heavily blurred images and fills the correct fields automatically.
+  stack: [LangChain, Ollama, SageMaker, Rekognition, S3, Django, Transformers]
+
+- id: solar-forecasting
+  title: Solar PV energy forecasting
+  type: Forecasting
+  org: Factity
+  text: Predicts the energy solar panels send to storage from environmental metrics.
+  result: A deployed supervised model that predicts PV output from environmental variables.
+  stack: [MLflow, SageMaker, scikit-learn, Python, Redis, Flask]
+
+- id: orange
+  title: Orange
+  type: Social network
+  image: orange.jpg
+  alt: The Orange logo, orange script lettering on a cream background
+  text: A social network where people hold conversations, share facts and fact-check each other, with Mistral AI improving interaction and accuracy.
+  stack: [Mistral AI]
+  links:
+    - [Source on GitHub, "https://github.com/Mukullight/orange"]
+
+- id: nullval
+  title: NullVal
+  type: Python library
+  image: nullval.jpg
+  alt: The nullval package page on PyPI
+  text: Methods for handling null values and outliers, with numerical techniques that choose the right replacement values for your dataframe.
+  stack: [Python]
+  links:
+    - [Source on GitHub, "https://github.com/Mukullight/nullvalue"]
+
+- id: book-explorer
+  title: Book Explorer
+  type: Mobile app
+  image: bookapp.jpg
+  alt: Three screens of the Book Explorer app, showing search results, a book’s details and popular books
+  text: Browse bestsellers or search any title through the Google Books API. Runs on Android, iOS and the web, with no API key needed.
+  stack: [React Native, Expo, TypeScript, NativeWind, Google Books API]
+  links:
+    - [Source on GitHub, "https://github.com/Mukullight/bookapp"]
+
+- id: tokviz
+  title: TokViz
+  type: Interpretability
+  text: Shows how different language models tokenise the same text, side by side, with tokens colour-coded by their properties.
+  stack: [Next.js, React, Transformers, Python, LLM APIs]
+
+- id: recommender
+  title: Hybrid recommender
+  type: Recommendation
+  text: Movie recommendations that combine collaborative and content-based filtering, and learn from interactions in real time.
+  stack: [Collaborative filtering, Content-based filtering]
+
+- id: character-ai
+  title: Character AI
+  type: Persona modelling
+  text: Replies in the voice of Dostoevsky’s characters, trained on a corpus of his texts.
+  stack: [NLP, Style modelling]

@@ -1,0 +1,346 @@
+# Everything on the Research and Writing pages. One entry per piece; `section` decides where it appears:
+# research, dashboards, essays, foundations, techniques, wip. `image` is a 960x600 preview in docs/images/writing/.
+
+- id: steering
+  section: research
+  title: Endogenous steering resistance
+  tag: Mechanistic interpretability
+  text: Measuring and steering an LLM when unrelated activations are induced — and correcting the generations that
+    drift because of them.
+  url: https://factity.github.io/endogenous-resist/final.html
+  image: steering.jpg
+
+- id: gram
+  section: research
+  title: 'GRAM: modular deployment'
+  tag: Paper replication
+  text: Replication results for the GRAM approach — one model that can forget on command, built for modular deployment.
+  url: https://factity.github.io/interpretability/final.html
+  image: gram.jpg
+
+- id: kg
+  section: research
+  title: EU AI Act × G7 Hiroshima Process
+  tag: AI governance
+  text: An interactive knowledge graph comparing the EU AI Act with the G7 Hiroshima AI Process.
+  url: https://factity.github.io/commonanity-analysis/graph.html
+  image: kg.jpg
+
+- id: superposition
+  section: research
+  title: Superposition in higher dimensions
+  tag: Paper replication
+  text: My replication of Anthropic’s toy models of superposition, written in Telugu.
+  url: https://mukullight.github.io/telugu/Untitled.html
+  image: superposition.jpg
+
+- id: collapse
+  section: research
+  title: Model collapse and creativity
+  tag: Toy model
+  text: A simple dynamical model of what happens to fringe ideas and human values as the internet fills up with
+    AI-generated text.
+  url: https://factity.github.io/valuesdegeneration/model.html
+  image: collapse.jpg
+
+- id: monitor-lab
+  section: dashboards
+  title: Monitor Lab
+  tag: Fine-tuning
+  text: Can a small fine-tuned model watch a coding agent as well as a prompted one, for less? I train an open model
+    on a free Kaggle GPU and compare the two.
+  url: https://monitor-lab-opal.vercel.app/
+  image: monitor-lab.jpg
+
+- id: watcher-test-bench
+  section: dashboards
+  title: Watcher test bench
+  tag: Red-teaming
+  text: Which dangerous agent actions does Apollo Research’s Watcher stop? I send risky and harmless actions through
+    the real program, with open models standing in for its private grader. These are my results, not Apollo’s.
+  url: https://watcher-dashboard-inky.vercel.app/
+  image: watcher-test-bench.jpg
+
+- id: security-cascade
+  section: dashboards
+  title: Security cascade
+  tag: Hierarchical monitoring
+  text: Cheap checks first, expensive ones only where they’re needed. Fast pattern monitors read every file an agent
+    writes, and bigger models look only at what gets flagged. The results so far cover the fast monitors.
+  url: https://security-cascade.vercel.app/
+  image: security-cascade.jpg
+
+- id: side-task-arena
+  section: dashboards
+  title: Side-task arena
+  tag: Control setting
+  text: A coding agent works on normal tickets in sandboxed repositories. I slip harmful actions into copies of
+    its sessions and measure which ones each monitor stops.
+  url: https://side-task-arena.vercel.app/
+  image: side-task-arena.jpg
+
+- id: transformer
+  section: foundations
+  title: Inside the transformer
+  tag: Deep dive
+  text: The internals of the transformer model, layer by layer.
+  url: https://factity.github.io/safe-ai/interp_test
+  image: transformer.jpg
+
+- id: slt
+  section: foundations
+  title: ML through statistical learning theory
+  tag: Learning theory
+  text: Machine learning from a statistical-learning-theory perspective, with rigorous proofs, corollaries and definitions.
+  url: https://factity.github.io/safe-ai/APPEN/ml.html
+  image: slt.jpg
+
+- id: linalg
+  section: foundations
+  title: Linear algebra
+  tag: Mathematics
+  text: Core linear-algebra concepts and theory for machine learning.
+  url: https://factity.github.io/safe-ai/APPEN/Linearalgebra.html
+  image: linalg.jpg
+
+- id: calculus
+  section: foundations
+  title: Calculus
+  tag: Mathematics
+  text: Limits, derivatives and the calculus that powers optimisation.
+  url: https://factity.github.io/safe-ai/APPEN/%20Calculus.html
+  image: calculus.jpg
+
+- id: stats
+  section: foundations
+  title: Probability & statistics
+  tag: Mathematics
+  text: Probability and statistics foundations for ML practitioners.
+  url: https://factity.github.io/safe-ai/APPEN/stats.html
+  image: stats.jpg
+
+- id: rl
+  section: foundations
+  title: Reinforcement learning
+  tag: Adaptation
+  text: Reinforcement learning adapted from another language into a new, more interactive format.
+  url: https://factity.github.io/safe-ai/APPEN/REINFORCMENT.html
+  image: rl.jpg
+
+- id: weights
+  section: techniques
+  title: Constraining weight vectors
+  tag: Robustness
+  text: Techniques that constrain weight vectors to tackle vanishing and exploding gradients and improve robustness
+    to inputs.
+  url: https://factity.github.io/fairness/draftnormal
+  image: weights.jpg
+
+- id: cot
+  section: techniques
+  title: How AI thinks, fast & slow
+  tag: Interpretability
+  text: Why we should look at model internals through chain of thought — and the concepts around it.
+  url: https://factity.github.io/fairness/bloxt
+  image: cot.jpg
+
+- id: scaling
+  section: essays
+  title: How to grow AI?
+  tag: AI policy
+  text: Scaling policies — and how human progress with AI should actually happen.
+  url: https://factity.github.io/fairness/blogdragon
+  image: scaling.jpg
+
+- id: diplomacy
+  section: essays
+  title: AI diplomacy
+  tag: Futures
+  text: 'A futuristic take on economics: why the currency of the future may be model weights.'
+  url: https://factity.github.io/fairness/diplomacy
+  image: diplomacy.jpg
+
+- id: agentic
+  section: essays
+  title: 'Agents: the age of action'
+  tag: Perspective
+  text: My perspective on agentic AI technology and where it is heading.
+  url: https://factapp-ea1z.onrender.com/blog
+  image: agentic.jpg
+
+- id: firstcontact
+  section: essays
+  title: '1984: first contact'
+  tag: Thought experiment
+  text: A thought experiment on the human psyche — and how an AGI’s first contact with humans might unfold.
+  url: https://factity.github.io/fairness/1984
+  image: firstcontact.jpg
+
+- id: duality
+  section: essays
+  title: Shadow mind
+  tag: Thought experiment
+  text: 'The duality of mind: stepping into the shoes of a sinister AI and a saintly one to see how different minds
+    respond.'
+  url: https://factity.github.io/fairness/dys
+  image: duality.jpg
+
+- id: fallout
+  section: essays
+  title: Nuclear · cyber · biological
+  tag: Risk
+  text: Studying past human mishaps — nuclear, biological and cyber — to plan for future AI incidents.
+  url: https://factity.github.io/fairness/fallout
+  image: fallout.jpg
+
+- id: questions
+  section: essays
+  title: 'AI safety: a precipice'
+  tag: Governance
+  text: Questions lead to answers — key open questions in AI safety and governance.
+  url: https://factity.github.io/fairness/questions
+  image: questions.jpg
+
+- id: satire
+  section: essays
+  title: The unfair observer
+  tag: Satire
+  text: A satirical take on the unfairness baked into AI training data.
+  url: https://factity.github.io/fairness/
+  image: satire.jpg
+
+- id: whysafety
+  section: essays
+  title: Why AI safety matters
+  tag: Perspective
+  text: Why people smirk when AI safety comes up, and why I think they shouldn’t.
+  url: https://factity.github.io/incident/ai-safety.html
+  image: whysafety.jpg
+
+- id: golem
+  section: essays
+  title: The king and the golem
+  tag: Reflection
+  text: 'A reflection on Richard Ngo’s short story: can a golem ever be loyal, and are we the ones to ask it?'
+  url: https://factity.github.io/incident/king-and-golem-reflection.html
+  image: golem.jpg
+
+- id: singularity
+  section: essays
+  title: From first principles to singularity
+  tag: Perspective
+  text: An old-style newspaper on the AI singularity, agency and a few unexplored ideas.
+  url: https://factity.github.io/fairness/news
+  image: singularity.jpg
+
+- id: humans
+  section: essays
+  title: Only humans can do it
+  tag: Short story
+  text: A funny little story about human misery and naivety.
+  url: https://factity.github.io/fairness/humans
+  image: humans.jpg
+
+- id: loser
+  section: essays
+  title: Lessons from a loser
+  tag: Notes
+  text: What I learned from a few months of blogging, in a world filling up with AI-generated content.
+  url: https://factity.github.io/NOTES/blogforbloggers.html
+  image: loser.jpg
+
+- id: safe-ai-book
+  section: wip
+  title: Building Safe Superintelligence
+  tag: Book · Draft
+  text: My open draft of a book on AI risk, safety and governance, published with Factity. Eight chapters and thirteen
+    appendices so far, and I’m still revising them.
+  url: https://factity.github.io/safe-ai/
+  image: safe-ai-book.jpg
+
+- id: rogue
+  section: wip
+  title: AI as a threat
+  tag: Chapter 1 · Rogue AI
+  text: The pure threat from AI as an entity in itself — rather than through human intervention.
+  url: https://factity.github.io/safe-ai/aiasathreat.html
+  image: rogue.jpg
+
+- id: book-human-misery
+  section: wip
+  title: Human misery
+  tag: Chapter 2 · Society
+  text: How people, using AI or neglecting it, could make human life worse. What history teaches, which threats
+    AI really changes, and how institutions and power give way.
+  url: https://factity.github.io/safe-ai/humanmisery.html
+  image: book-human-misery.jpg
+
+- id: book-scaling-laws
+  section: wip
+  title: Scaling laws and singularity
+  tag: Chapter 3 · Capabilities
+  text: What happens when you keep making models bigger, whether progress could feed on itself, whether a machine
+    could feel, and what the world might look like afterwards.
+  url: https://factity.github.io/safe-ai/scalinglaws.html
+  image: book-scaling-laws.jpg
+
+- id: book-agentic-ai
+  section: wip
+  title: Agentic AI systems
+  tag: Chapter 4 · Agents
+  text: Systems that plan, use tools and work beside other systems. How groups of agents cooperate, collude and
+    fail, and how to test, watch and govern them.
+  url: https://factity.github.io/safe-ai/agenticai.html
+  image: book-agentic-ai.jpg
+
+- id: book-safe-ai-evaluation
+  section: wip
+  title: Safe AI and evaluation
+  tag: Chapter 5 · Alignment
+  text: 'The technical core of the book: teaching a model what we want, checking what it learned, looking inside
+    it, and staying in control when the checks fail.'
+  url: https://factity.github.io/safe-ai/safeaiandevaluation.html
+  image: book-safe-ai-evaluation.jpg
+
+- id: book-ai-governance
+  section: wip
+  title: AI governance
+  tag: Chapter 6 · Policy
+  text: Who makes the rules, what the rules say, and whether they bite. Standards, laws, company boards, treaties
+    and compute.
+  url: https://factity.github.io/safe-ai/aigovernance.html
+  image: book-ai-governance.jpg
+
+- id: book-ai-economics
+  section: wip
+  title: AI economics, law and ethics
+  tag: Chapter 7 · Economics and law
+  text: What we owe each other, who pays when a machine causes harm, what happens to work and wealth, and why Asimov’s
+    three laws were written to fail.
+  url: https://factity.github.io/safe-ai/aieconomics.html
+  image: book-ai-economics.jpg
+
+- id: book-ai-diplomacy
+  section: wip
+  title: AI diplomacy and democracy
+  tag: Chapter 8 · Geopolitics
+  text: How AI changes voting, persuasion, supply chains and science, and what it means to send minds, ours or built
+    ones, away from Earth.
+  url: https://factity.github.io/safe-ai/aidiplomacy.html
+  image: book-ai-diplomacy.jpg
+
+- id: interp
+  section: wip
+  title: Understanding the internals of AI models
+  tag: Interpretability
+  text: A growing guide to interpretability and what happens inside models.
+  url: https://factity.github.io/safe-ai/interp
+  image: interp.jpg
+
+- id: iaea
+  section: wip
+  title: Making the world a better place
+  tag: AI governance
+  text: Notes on ideology, the Cold War and the founding of the IAEA, read as a case study for AI governance.
+  url: https://factity.github.io/nuclear/draft.html
+  image: iaea.jpg

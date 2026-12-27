@@ -1,0 +1,36 @@
+{#- A ruled column: title, text and a link. Used in the coloured bands. -#}
+{% macro column(title, text, url, link, meta='', level=3) -%}
+{%- set out = url.startswith('http') -%}
+<article class="col">
+  {% if meta %}<p class="meta">{{ meta }}</p>{% endif %}
+  <h{{ level }} class="col-t"><a href="{{ url if out else url | url }}"{% if out %} target="_blank" rel="noopener"{% endif %}>{{ title }}</a></h{{ level }}>
+  <p>{{ text }}</p>
+  <p class="more" aria-hidden="true"><a href="{{ url if out else url | url }}" tabindex="-1"{% if out %} target="_blank" rel="noopener"{% endif %}>{{ link }}</a></p>
+</article>
+{%- endmacro %}
+
+{#- An image card, for anything with a 960x600 preview. -#}
+{% macro card(w) -%}
+<article class="card" id="{{ w.id }}">
+  <a href="{{ w.url }}" target="_blank" rel="noopener">
+    <span class="thumb"><img src="{{ ('images/writing/' ~ w.image) | url }}" alt="" width="960" height="600" loading="lazy"></span>
+    <span class="meta">{{ w.tag }}</span>
+    <h3>{{ w.title }}</h3>
+  </a>
+  <p>{{ w.text }}</p>
+</article>
+{%- endmacro %}
+
+{#- A table row: what it is, title and description, details. -#}
+{% macro row(kind, title, text, detail, url='', id='', extra=false) -%}
+{%- set out = url.startswith('http') -%}
+<li class="row"{% if id %} id="{{ id }}"{% endif %}{% if extra %} data-extra{% endif %}>
+  <span class="row-k">{{ kind }}</span>
+  <div class="row-t"><h3>{% if url %}<a href="{{ url if out else url | url }}"{% if out %} target="_blank" rel="noopener"{% endif %}>{{ title }}</a>{% else %}{{ title }}{% endif %}</h3>{% if text %}<p>{{ text }}</p>{% endif %}</div>
+  <p class="row-d">{{ detail }}</p>
+</li>
+{%- endmacro %}
+
+{% macro links(items) -%}
+<p class="links">{% for l in items %}<a href="{{ l[1] }}" target="_blank" rel="noopener">{{ l[0] }}</a>{% endfor %}</p>
+{%- endmacro %}

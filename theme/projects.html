@@ -1,0 +1,62 @@
+{% extends "main.html" %}
+{% import "partials/macros.html" as m with context %}
+{% block content %}
+{% set rag = data.projects | selectattr('id', 'equalto', 'rag-engine') | first %}
+<section class="band tone-deep" id="rag-engine">
+  <div class="wrap">
+    <div class="split">
+      <h2 class="h2">{{ rag.title }}</h2>
+      <p class="intro">Data is chunked and embedded into a vector database. A query engine retrieves the relevant chunks, a locally served LLM writes the response from them, and an action stage carries it out, with feedback going back to the model.</p>
+    </div>
+    <figure class="rag">
+      <div class="scroll" tabindex="0" role="group" aria-label="RAG engine diagram"><div class="panel">{% include "partials/rag.svg.html" %}</div></div>
+      <figcaption><span class="hint-hover">Hover a stage or a note below to trace it</span><span class="hint-swipe">Swipe the diagram to see it all</span><button type="button" class="rag-replay">Replay</button></figcaption>
+    </figure>
+    <ol class="cols cols-3 rag-notes">
+      {% for t, d in [
+        ('Dataset', 'Source files sit in Amazon S3 and Google Cloud Storage buckets, alongside text from the web, wikis and books. Scanned pages go through OCR first, so every source enters the pipeline as plain text.'),
+        ('Vectorized chunks', 'LangChain document loaders read each file and a text splitter cuts it into chunks. A Hugging Face Transformers model embeds every chunk, and the vectors go into the vector database with their source document as metadata.'),
+        ('Base LLM', 'An open-weights model served locally through Ollama, so prompts and documents stay on the company’s own infrastructure instead of going to a third-party LLM API.'),
+        ('Query engine', 'A LangChain retrieval chain behind a Django API. It embeds the query with the same model, runs a similarity search over the vector database and weights each hit by the importance of its source document.'),
+        ('Query and relevant docs', 'The top-ranked chunks are packed into the prompt with the original query and sent to the base LLM, which generates a response grounded in that retrieved context.'),
+        ('Action and feedback', 'The response goes to task execution, which acts on it and returns the output. Feedback from each run goes back to the model, closing the loop on the right of the diagram.')] %}
+      <li class="col" data-note="{{ loop.index }}"><h3 class="col-t">{{ loop.index }}. {{ t }}</h3><p>{{ d }}</p></li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="selected">
+  <div class="wrap">
+    <h2 class="h2">Selected projects</h2>
+    <div class="cards">
+      {% for p in data.projects if p.image %}
+      <article class="card" id="{{ p.id }}">
+        <a href="{{ p.links[0][1] }}" target="_blank" rel="noopener">
+          <span class="thumb plain"><img src="{{ ('images/projects/' ~ p.image) | url }}" alt="{{ p.alt }}" width="960" height="600" loading="lazy"></span>
+          <span class="meta">{{ p.type }}</span>
+          <h3>{{ p.title }}</h3>
+        </a>
+        <p>{{ p.text }}</p>
+        <p class="stack">{{ p.stack | join(', ') }}</p>
+        {{ m.links(p.links) }}
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band tone-grey" id="more">
+  <div class="wrap rail">
+    <div class="rail-side"><h2 class="h2">More projects</h2></div>
+    <div>
+      <div class="row row-head" aria-hidden="true"><span>Type</span><span>Project</span><span>Built with</span></div>
+      <ul class="rows">
+        {% for p in data.projects if not p.image and p.id != 'rag-engine' %}
+        {{ m.row(p.type, p.title, p.text ~ (' ' ~ p.result if p.result else ''), p.stack | join(', '), id=p.id) }}
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,35 @@
+{% extends "main.html" %}
+{% import "partials/macros.html" as m with context %}
+{% block content %}
+<div class="wrap page-intro split-wide">
+  <p class="statement">I test monitors that watch coding agents, replicate interpretability papers, compare AI governance frameworks, and build mathematical models.</p>
+  <div>
+    <h2>Tools</h2>
+    <ul class="plain"><li>Inspect</li><li>TransformerLens</li><li>SAELens</li><li>Captum</li><li>Garak</li><li>PyRIT</li></ul>
+    <p class="links"><a href="{{ 'skills/#ai-safety' | url }}">All AI safety tools</a></p>
+  </div>
+</div>
+
+<section class="band tone-grey" id="oversight">
+  <div class="wrap">
+    <div class="split"><h2 class="h2">Agent monitoring</h2><p class="intro">Four live dashboards that test ways to catch harmful actions by AI coding agents.</p></div>
+    <div class="cards">
+      {% for w in data.writing if w.section == 'dashboards' %}{{ m.card(w) }}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band" id="interpretability">
+  <div class="wrap">
+    <div class="split"><h2 class="h2">Interpretability and governance</h2><p class="intro">Interpretability experiments, paper replications, a toy model and a policy knowledge graph.</p></div>
+    <div class="cards cards-3">
+      {% for w in data.writing if w.section == 'research' %}{{ m.card(w) }}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{%- set smote %}{% include "partials/smote.svg.html" %}{% endset %}
+{%- set richards %}{% include "partials/richards.svg.html" %}{% endset %}
+{{ page.content | replace('<!-- smote.svg -->', smote) | replace('<!-- richards.svg -->', richards) }}
+{% endblock %}

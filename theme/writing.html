@@ -1,0 +1,49 @@
+{% extends "main.html" %}
+{% import "partials/macros.html" as m with context %}
+{% block content %}
+{% set wip = data.writing | selectattr('section', 'equalto', 'wip') | list %}
+<section class="band first" id="essays">
+  <div class="wrap">
+    <div class="split"><h2 class="h2">Essays</h2><p class="intro">Policy, diplomacy, thought experiments, short stories and satire. Most of them were written for Factity, a non-profit AI safety platform.</p></div>
+    <div class="cards cards-3">
+      {% for w in data.writing if w.section == 'essays' %}{{ m.card(w) }}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band tone-grey" id="foundations">
+  <div class="wrap rail">
+    <div class="rail-side"><h2 class="h2">Foundations</h2><p>The mathematics behind machine learning, written for practitioners, and methods for more robust training.</p></div>
+    <div>
+      <div class="row row-2 row-head" aria-hidden="true"><span>Subject</span><span>Title</span></div>
+      <ul class="rows rows-2">
+        {% for w in data.writing if w.section in ('foundations', 'techniques') %}
+        <li class="row row-2" id="{{ w.id }}"><span class="row-k">{{ w.tag }}</span><div class="row-t"><h3><a href="{{ w.url }}" target="_blank" rel="noopener">{{ w.title }}</a></h3><p>{{ w.text }}</p></div></li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band tone-deep" id="book">
+  <div class="wrap">
+    {% set book = writing['safe-ai-book'] %}
+    <div class="split"><h2 class="h2"><a href="{{ book.url }}" target="_blank" rel="noopener">{{ book.title }}</a></h2><p class="intro">{{ book.text }}</p></div>
+    <div class="cols cols-4">
+      {% for w in wip if w.tag.startswith('Chapter') %}{{ m.column(w.title, w.text, w.url, 'Read the draft', w.tag) }}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band" id="notes">
+  <div class="wrap">
+    <h2 class="h2">Also in progress</h2>
+    <div class="cards">
+      {% for w in wip if not w.tag.startswith('Chapter') and w.id != 'safe-ai-book' %}{{ m.card(w) }}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock %}

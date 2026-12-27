@@ -1,0 +1,16 @@
+{% extends "main.html" %}
+{% block content %}
+<div class="wrap page-intro"><p class="statement">Books I’ve read and keep going back to.</p></div>
+{% for g in data.books %}
+<section class="band first">
+  <div class="wrap shelf">
+    <h2 class="h3">{{ g.name }}</h2>
+    <ul class="books">
+      {% for b in g.books %}
+      <li><span class="cover"><img src="{{ ('images/books/' ~ b[0]) | url }}" alt="" loading="lazy"></span><strong>{{ b[1] }}</strong><span>{{ b[2] }}</span></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+{% endfor %}
+{% endblock %}

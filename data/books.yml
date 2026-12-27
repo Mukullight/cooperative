@@ -1,0 +1,73 @@
+# The Bookshelf page: [cover in docs/images/books/, title, author].
+
+- name: AI and machine learning
+  books:
+    - [03.jpg, "Impromptu: Amplifying Our Humanity Through AI", "Reid Hoffman with GPT-4"]
+    - [04.jpg, "Hands-On Explainable AI (XAI) with Python", "Denis Rothman"]
+    - [05.jpg, "Explainable AI: Driving Business Value Through Greater Understanding", "PwC"]
+    - [44.jpg, "Artificial Intelligence: A Modern Approach", "Stuart Russell, Peter Norvig"]
+    - [50.jpg, "Deep Learning", "Ian Goodfellow, Yoshua Bengio, Aaron Courville"]
+    - [54.jpg, "Deep Learning with Python", "François Chollet"]
+    - [07.jpg, "Practical Deep Learning at Scale with MLflow", "Yong Liu"]
+    - [20.jpg, "Understanding Machine Learning", "Shai Shalev-Shwartz, Shai Ben-David"]
+    - [21.jpg, "Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow", "Aurélien Géron"]
+    - [18.jpg, "Hands-On Unsupervised Learning Using Python", "Ankur A. Patel"]
+    - [06.jpg, "Mathematics for Machine Learning", "Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong"]
+    - [08.jpg, "Natural Language Processing with Python", "Steven Bird, Ewan Klein, Edward Loper"]
+    - [46.jpg, "Fuzzy Sets and Fuzzy Logic", "George J. Klir, Bo Yuan"]
+    - [47.jpg, "First Course on Fuzzy Theory and Applications", "Kwang H. Lee"]
+
+- name: Mathematics and statistics
+  books:
+    - [01.jpg, "An Introduction to Mathematical Modeling", "Edward A. Bender"]
+    - [39.jpg, "Introduction to Graph Theory", "Douglas B. West"]
+    - [38.jpg, "Three Views of Logic", "Donald W. Loveland, Richard E. Hodel, S. G. Sterrett"]
+    - [34.jpg, "Linear Algebra", "Jim Hefferon"]
+    - [36.jpg, "Linear Algebra", "Kenneth Hoffman, Ray Kunze"]
+    - [51.jpg, "Contemporary Abstract Algebra", "Joseph A. Gallian"]
+    - [37.jpg, "Elementary Number Theory", "David M. Burton"]
+    - [43.jpg, "Discrete Mathematical Structures", "Bernard Kolman, Robert Busby, Sharon Ross"]
+    - [55.jpg, "A First Course in Complex Analysis with Applications", "Dennis G. Zill, Patrick D. Shanahan"]
+    - [41.jpg, "Advanced Engineering Mathematics", "H. K. Dass"]
+    - [45.jpg, "Ordinary and Partial Differential Equations", "M. D. Raisinghania"]
+    - [56.jpg, "Integral Equations and Boundary Value Problems", "M. D. Raisinghania"]
+    - [30.jpg, "Elements of Partial Differential Equations", "Ian N. Sneddon"]
+    - [57.jpg, "Introduction to Partial Differential Equations", "K. Sankara Rao"]
+    - [49.jpg, "Numerical Methods: Problems and Solutions", "M. K. Jain, S. R. K. Iyengar, R. K. Jain"]
+    - [35.jpg, "Operations Research: An Introduction", "Hamdy A. Taha"]
+    - [24.jpg, "Statistical Models", "A. C. Davison"]
+    - [31.jpg, "Fundamentals of Mathematical Statistics", "S. C. Gupta, V. K. Kapoor"]
+    - [32.jpg, "Fundamentals of Applied Statistics", "S. C. Gupta, V. K. Kapoor"]
+    - [48.jpg, "Logistic Regression: A Self-Learning Text", "David G. Kleinbaum, Mitchel Klein"]
+    - [26.jpg, "Mathematical Foundations of Data Sciences", "Gabriel Peyré"]
+    - [19.jpg, "Lectures on Mathematical Computing with Python", "Jay Gopalakrishnan"]
+    - [12.jpg, "Notes on Financial Risk and Analytics", "Nicolas Privault"]
+
+- name: Data and databases
+  books:
+    - [13.jpg, "Graph Algorithms", "Mark Needham, Amy E. Hodler"]
+    - [15.jpg, "The Definitive Guide to Graph Databases for the RDBMS Developer", "Michael Hunger, Ryan Boyd, William Lyon"]
+    - [28.jpg, "Database System Concepts", "Abraham Silberschatz, Henry F. Korth, S. Sudarshan"]
+    - [53.jpg, "Database Modeling and Design", "Toby Teorey, Sam Lightstone, Tom Nadeau"]
+    - [52.jpg, "Introduction of Oracle Database", "P. Gupta"]
+    - [09.jpg, "The Big Book of Data Engineering", "Databricks"]
+    - [10.jpg, "Cloud Data Engineering for Dummies", "David Baum"]
+    - [11.jpg, "Interactive Dashboards and Data Apps with Plotly and Dash", "Elias Dabbas"]
+
+- name: Programming and systems
+  books:
+    - [33.jpg, "Fundamentals of Software Architecture", "Mark Richards, Neal Ford"]
+    - [16.jpg, "Hacking and Securing Docker Containers", "Srinivasarao Kotipalli"]
+    - [17.jpg, "CUDA C Programming Guide", "NVIDIA"]
+    - [14.jpg, "Full Stack Django and React", "Packt"]
+    - [22.jpg, "Automate the Boring Stuff with Python", "Al Sweigart"]
+    - [23.jpg, "Data Structures and Algorithms", "G. A. V. Pai"]
+    - [27.jpg, "A First Course on Data Structures in Python", "Donald R. Sheehy"]
+    - [40.jpg, "Data Structures Using C", "Reema Thareja"]
+    - [25.jpg, "Let Us C", "Yashavant Kanetkar"]
+    - [42.jpg, "Java: How to Program", "Paul Deitel, Harvey Deitel"]
+
+- name: Business
+  books:
+    - [29.jpg, "Business Dynamics: Systems Thinking and Modeling for a Complex World", "John D. Sterman"]
+    - [02.jpg, "Banking. But better.", "Starling Bank"]
