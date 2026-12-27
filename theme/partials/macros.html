@@ -31,6 +31,11 @@
 </li>
 {%- endmacro %}
 
+{#- An organisation's logo in an arch. -#}
+{% macro org(o) -%}
+<span class="arch arch-org{% if o.fill == 'cover' %} arch-cover{% endif %}"{% if o.fill and o.fill != 'cover' %} style="background:{{ o.fill }}"{% endif %}><img src="{{ ('images/logos/' ~ o.logo) | url }}" alt="" loading="lazy"></span>
+{%- endmacro %}
+
 {% macro links(items) -%}
 <p class="links">{% for l in items %}<a href="{{ l[1] }}" target="_blank" rel="noopener">{{ l[0] }}</a>{% endfor %}</p>
 {%- endmacro %}

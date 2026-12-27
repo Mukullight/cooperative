@@ -1,4 +1,6 @@
 # The Experience page. `summary` is the short version used on the home page.
+# `logo` is a file in docs/images/logos/, shown in an arch. `fill` is optional: a colour for the arch,
+# or `cover` to let the logo image fill it.
 
 roles:
   - id: sobha
@@ -19,6 +21,7 @@ roles:
     title: AI Developer
     note: Independent contractor
     logo: Fact-ity.png
+    fill: cover
     summary: Retrieval, evaluation, document AI and forecasting projects, plus conference talks and grant writing.
     text: Factity is a non-profit AI safety platform. I built its landing page and backend, and work on projects across retrieval, evaluation, document AI, finance and energy forecasting.
     projects: Factity
@@ -32,6 +35,7 @@ roles:
     place: Birmingham, UK
     title: Quantitative Developer
     logo: figg.jpeg
+    fill: cover
     summary: Real-time news sentiment for FTSE 100 companies, scored by locally run Llama models.
     text: I built NLP dashboards on local AI models (Llama Stack) that turn streamed financial news into real-time sentiment for FTSE 100 companies.
     points:
@@ -70,6 +74,7 @@ education:
     place: Birmingham, UK
     grade: Merit
     logo: bcu.jpg
+    fill: "#010c5e"
     courses: Python, applied AI, AI safety, machine learning, FinTech, risk and portfolio management
   - when: Jul 2020 – Jun 2023
     title: BSc Mathematics and Computer Science
@@ -82,16 +87,19 @@ education:
 volunteering:
   - when: 2025 – Present
     org: Saint Francis Hospice
+    logo: saint-francis-hospice.png
     title: Charity volunteer
     place: London, UK
     text: Charity shop work that raises funds for hospice care and community outreach.
   - when: 2020 – Present
     org: Society for Data Science
+    logo: sds.png
     title: Volunteer educator
     place: Ranchi, India
     text: I organise technical events, teach junior developers and lead several non-profit open-source projects.
   - when: "2022"
     org: Indian Mathematical Society
+    logo: ims.jpeg
     title: Lecturer and coordinator
     place: India
     text: Taught supervised learning (loss functions) and coordinated scheduling, the website, events and volunteers.

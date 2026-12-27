@@ -7,7 +7,7 @@
     {% for r in data.experience.roles %}
     <article class="role" id="{{ r.id }}">
       <div class="role-side">
-        <span class="logo"><img src="{{ ('images/logos/' ~ r.logo) | url }}" alt="" loading="lazy"></span>
+        {{ m.org(r) }}
         <p><strong>{{ r.org }}</strong><br>{{ r.when }}<br>{{ r.place }}{% if r.note %}<br>{{ r.note }}{% endif %}</p>
       </div>
       <div class="role-main">
@@ -44,7 +44,7 @@
     <h2 class="h2">Education</h2>
     <div class="cols cols-half">
       {% for e in data.experience.education %}
-      <article class="col"><p class="meta">{{ e.when }}</p><h3 class="col-t">{{ e.title }}</h3><p><strong>{{ e.org }}</strong>, {{ e.place }}<br>{{ e.grade }}</p><p>{{ e.courses }}.</p></article>
+      <article>{{ m.org(e) }}<div class="col"><p class="meta">{{ e.when }}</p><h3 class="col-t">{{ e.title }}</h3><p><strong>{{ e.org }}</strong>, {{ e.place }}<br>{{ e.grade }}</p><p>{{ e.courses }}.</p></div></article>
       {% endfor %}
     </div>
   </div>
@@ -65,7 +65,7 @@
     <h2 class="h2">Volunteering</h2>
     <div class="cols cols-3">
       {% for v in data.experience.volunteering %}
-      <article class="col"><p class="meta">{{ v.when }}</p><h3 class="col-t">{{ v.org }}</h3><p><strong>{{ v.title }}</strong>, {{ v.place }}</p><p>{{ v.text }}</p></article>
+      <article>{{ m.org(v) }}<div class="col"><p class="meta">{{ v.when }}</p><h3 class="col-t">{{ v.org }}</h3><p><strong>{{ v.title }}</strong>, {{ v.place }}</p><p>{{ v.text }}</p></div></article>
       {% endfor %}
     </div>
   </div>

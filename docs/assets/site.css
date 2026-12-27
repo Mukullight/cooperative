@@ -154,8 +154,6 @@ html:not(.js) .find { display: none; }
 .role { display: grid; grid-template-columns: minmax(0, 21.8fr) minmax(0, 73fr); gap: 24px var(--gap); border-top: 1px solid var(--rule); padding-block: 20px clamp(44px, 5vw, 80px); }
 .role:last-child { padding-bottom: 0; }
 .role-side { font-size: .97rem; }
-.logo { display: grid; place-items: center; width: 56px; height: 56px; padding: 6px; background: #fff; border: 1px solid #d5dadd; margin-bottom: 16px; }
-.logo img { max-width: 100%; max-height: 100%; object-fit: contain; }
 .role-t { font-size: var(--t-statement); line-height: 1.15; letter-spacing: -.025em; font-weight: 600; }
 .role-text { font-size: 1.0625rem; margin-top: 14px; max-width: 64ch; }
 .points { margin-top: 26px; }
@@ -293,6 +291,15 @@ html:not(.js) .find { display: none; }
 .tone-deep .arch-line { background: #1b413c; }
 .skill:hover .arch img { transform: translateY(-9%) scale(1.12); }
 
+/* organisations: the same arch, standing on the rule of the entry below it */
+.arch-org { width: clamp(128px, 62%, 190px); margin: 0; padding-top: 10%; background: var(--grey); }
+.arch-org img { width: 64%; height: 56%; mix-blend-mode: multiply; }
+.arch-org[style] img { mix-blend-mode: normal; }
+.tone-grey .arch-org, .tone-deep .arch-org { background: #fff; }
+.arch-cover { padding: 0; overflow: hidden; }
+.arch-cover img { width: 100%; height: 100%; object-fit: cover; mix-blend-mode: normal; }
+.role-side .arch-org { margin-bottom: 16px; }
+
 /* ---------- bookshelf ---------- */
 .band:has(> .shelf) { padding-block: 0 clamp(48px, 5vw, 84px); }
 .shelf { display: grid; grid-template-columns: minmax(0, 21.8fr) minmax(0, 73fr); gap: 24px var(--gap); }
@@ -332,8 +339,8 @@ html:not(.js) .find { display: none; }
   .rail .h2 { margin-bottom: 24px; }
   .rail-side { position: static; }
   .find label { max-width: none; }
-  .role-side { display: flex; gap: 16px; align-items: start; }
-  .logo { flex: none; margin: 0; }
+  .role-side { display: flex; gap: 20px; align-items: end; }
+  .role-side .arch-org { flex: none; width: 112px; margin: 0; }
 }
 @media (max-width: 760px) {
   .nav { min-height: 68px; flex-wrap: wrap; }

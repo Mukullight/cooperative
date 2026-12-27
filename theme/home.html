@@ -36,7 +36,7 @@
     <h2 class="h2"><a href="{{ 'experience/' | url }}">Experience</a></h2>
     <div class="cols cols-5">
       {% for r in data.experience.roles %}
-      {{ m.column(r.org, r.summary, 'experience/#' ~ r.id, r.title, r.when) }}
+      <div>{{ m.org(r) }}{{ m.column(r.org, r.summary, 'experience/#' ~ r.id, r.title, r.when) }}</div>
       {% endfor %}
     </div>
   </div>
