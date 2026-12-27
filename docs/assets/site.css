@@ -268,6 +268,31 @@ html:not(.js) .find { display: none; }
 .rag-notes li { transition: opacity .2s; }
 .rag-notes.trace li:not(.lit) { opacity: .45; }
 
+/* ---------- skills: everything stands in an arch, the shape of the mn mark ---------- */
+.skills-hero { display: grid; grid-template-columns: minmax(0, 21.8fr) minmax(0, 73fr); gap: 0 var(--gap); align-items: end; }
+.skills-hero h1 { font-size: var(--t-page); font-weight: 400; line-height: 1.04; letter-spacing: -.045em; margin-left: -.04em; padding-bottom: clamp(28px, 3.2vw, 56px); color: var(--head); }
+.colonnade { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: clamp(6px, .9vw, 16px); align-items: end; height: clamp(170px, 22vw, 380px); overflow: hidden; }
+.pillar { height: var(--h); border-radius: 999px 999px 0 0; animation: rise .9s cubic-bezier(.2,.7,.2,1) calc(var(--i) * 70ms) both; }
+.pillar-green { background: var(--green); }
+.pillar-mint { background: var(--mint); }
+.pillar-white { background: #fff; }
+.pillar img { width: 100%; aspect-ratio: 1; padding: 24%; object-fit: contain; }
+@keyframes rise { from { transform: translateY(101%); } }
+
+.skill-group { display: grid; grid-template-columns: minmax(0, 21.8fr) minmax(0, 73fr); gap: 24px var(--gap); border-top: 1px solid var(--rule); padding-top: 18px; }
+.skill-group + .skill-group { margin-top: clamp(44px, 4.6vw, 76px); }
+.skill-group .col-t { position: sticky; top: 28px; align-self: start; }
+.skills { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 32px clamp(12px, 1.7vw, 28px); }
+.skill { font-size: var(--t-small); line-height: 1.3; }
+.skill strong, .skill .meta { display: block; }
+.skill .meta { font-size: .82rem; }
+.arch { display: grid; place-items: center; aspect-ratio: 1 / 1.12; padding-top: 12%; margin-bottom: 12px; background: #fff; border-radius: 999px 999px 0 0; transition: background .25s; }
+.arch img { width: 46%; height: 46%; object-fit: contain; transition: transform .35s cubic-bezier(.2,.7,.2,1); }
+.arch-line { background: var(--deep); }
+.arch-line img { width: 38%; height: 38%; }
+.tone-deep .arch-line { background: #1b413c; }
+.skill:hover .arch img { transform: translateY(-9%) scale(1.12); }
+
 /* ---------- bookshelf ---------- */
 .band:has(> .shelf) { padding-block: 0 clamp(48px, 5vw, 84px); }
 .shelf { display: grid; grid-template-columns: minmax(0, 21.8fr) minmax(0, 73fr); gap: 24px var(--gap); }
@@ -295,11 +320,15 @@ html:not(.js) .find { display: none; }
 .foot-base p { max-width: 62ch; }
 
 /* ---------- small screens ---------- */
+@media (max-width: 1260px) { .skills { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+@media (max-width: 900px) { .skills { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (max-width: 1080px) {
   .lead-grid, .chart-fig { grid-template-columns: 1fr; }
   .cols-4, .cols-5 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cards-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .rail, .role, .shelf { grid-template-columns: 1fr; }
+  .rail, .role, .shelf, .skill-group, .skills-hero { grid-template-columns: 1fr; }
+  .skill-group .col-t { position: static; }
+  .skills-hero h1 { padding: clamp(40px, 6.2vw, 72px) 0 28px; }
   .rail .h2 { margin-bottom: 24px; }
   .rail-side { position: static; }
   .find label { max-width: none; }
@@ -326,8 +355,13 @@ html:not(.js) .find { display: none; }
 }
 @media (max-width: 520px) {
   .cols-2, .cols-4, .cols-5 { grid-template-columns: 1fr; }
-  .col .plain { columns: 2; column-gap: 20px; }
+  .skill { font-size: .84rem; }
+  .colonnade { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+  .pillar:nth-child(n+8) { display: none; }
 }
+@media (max-width: 640px) { .skills { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 12px; } }
+@media (max-width: 389px) { .skills { column-gap: 8px; } .skill { font-size: .79rem; } }
+@media (max-width: 359px) { .skills { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }

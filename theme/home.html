@@ -68,7 +68,7 @@
         {{ m.row('Role', r.title ~ ', ' ~ r.org, r.summary, r.when, 'experience/#' ~ r.id, extra=true) }}
         {% endfor %}
         {% for a in data.skills %}{% for g in a.groups %}
-        {{ m.row('Skills', g.name, g['items'] | join(', '), a.title, 'skills/#' ~ a.id, extra=true) }}
+        {{ m.row('Skills', g.name, g['items'] | map(attribute='name') | join(', '), a.title, 'skills/#' ~ a.id, extra=true) }}
         {% endfor %}{% endfor %}
       </ul>
       <p class="none" id="find-none" hidden>Nothing matches that. Try a single word, such as “agents” or “Django”.</p>

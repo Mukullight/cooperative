@@ -1,15 +1,41 @@
 {% extends "main.html" %}
+
+{% macro arch(i) -%}
+{% set line = i.icon.startswith('line/') %}
+<li class="skill">
+  <span class="arch{% if line %} arch-line{% endif %}"><img src="{{ ('images/skills/' ~ i.icon) | url }}" alt="" loading="lazy"></span>
+  <strong>{{ i.name }}</strong>{% if i.note %}<span class="meta">{{ i.note }}</span>{% endif %}
+</li>
+{%- endmacro %}
+
+{% block hero %}
+<div class="wrap skills-hero">
+  <h1>{{ page.meta.heading }}</h1>
+  <div class="colonnade" aria-hidden="true">
+    {% for h, look, icon in [
+      (44, 'green', ''), (70, 'white', 'pytorch.svg'), (54, 'mint', ''), (100, 'white', 'python.svg'), (78, 'green', ''),
+      (60, 'white', 'huggingface.svg'), (88, 'mint', ''), (50, 'white', 'neo4j.svg'), (72, 'green', '')] %}
+    <span class="pillar pillar-{{ look }}" style="--h:{{ h }}%;--i:{{ loop.index0 }}">{% if icon %}<img src="{{ ('images/skills/' ~ icon) | url }}" alt="">{% endif %}</span>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}
+
 {% block content %}
-{% for id, tone, n in [('ai-safety', 'white', 4), ('engineering', 'grey', 5), ('business', 'white', 4)] %}
+{% for id, tone in [('ai-safety', 'grey'), ('engineering', 'green'), ('business', 'deep')] %}
 {% set a = data.skills | selectattr('id', 'equalto', id) | first %}
 <section class="band tone-{{ tone }}" id="{{ a.id }}">
   <div class="wrap">
     <div class="split"><h2 class="h2">{{ a.title }}</h2>{% if a.text %}<p class="intro">{{ a.text }}</p>{% endif %}</div>
-    <div class="cols cols-{{ n }}">
-      {% for g in a.groups %}
-      <div class="col"><h3 class="col-t">{{ g.name }}</h3><ul class="plain">{% for i in g['items'] %}<li>{{ i }}</li>{% endfor %}</ul></div>
-      {% endfor %}
+    {% for g in a.groups %}
+    <div class="skill-group">
+      <h3 class="col-t">{{ g.name }}</h3>
+      <ul class="skills">
+        {% for i in g['items'] %}{{ arch(i) }}
+        {% endfor %}
+      </ul>
     </div>
+    {% endfor %}
   </div>
 </section>
 {% endfor %}

@@ -1,135 +1,137 @@
-# The Skills page.
+# The Skills page. Each item is {name, icon, note}; `note` is optional.
+# Icons live in docs/images/skills/. Tools use their own logo, shown on a white arch.
+# Concepts use a line icon from the line/ folder (Lucide, ISC licence), shown on a deep green arch.
 
 - id: engineering
   title: Engineering
   text: Languages, ML frameworks, databases, MLOps and cloud.
   groups:
-  - name: Programming languages
-    items:
-    - Python
-    - TypeScript
-    - JavaScript
-    - Java
-    - C#
-    - C
-    - SQL
-    - Cypher
-    - HTML
-    - CSS
-    - LaTeX
-  - name: Machine learning
-    items:
-    - PyTorch
-    - TensorFlow
-    - scikit-learn
-    - spaCy
-    - Hugging Face
-  - name: Databases
-    items:
-    - PostgreSQL
-    - MySQL
-    - MongoDB
-    - Chroma
-    - SQLite
-    - Neo4j
-    - Redis
-    - DuckDB
-  - name: MLOps frameworks
-    items:
-    - Kubeflow
-    - MLflow
-    - Airflow
-    - DVC
-    - Docker
-    - Kubernetes
-    - OpenShift
-    - AWS SageMaker
-    - Databricks
-  - name: Cloud & architecture
-    items:
-    - AWS
-    - Google Cloud
-    - Alibaba Cloud
-    - IBM Cloud
-    - Linux
-    - Load balancing
-    - Horizontal & vertical scaling
-    - Sharding
-    - Replication
-    - Idempotency
-    - Cloud-native security
-    - Distributed computing
+    - name: Programming languages
+      items:
+        - {name: Python, icon: python.svg}
+        - {name: TypeScript, icon: typescript.svg}
+        - {name: JavaScript, icon: javascript.svg}
+        - {name: Java, icon: java.png}
+        - {name: "C#", icon: csharp.svg}
+        - {name: C, icon: c.svg}
+        - {name: SQL, icon: sql.png}
+        - {name: Cypher, icon: neo4j.svg, note: Neo4j}
+        - {name: HTML, icon: html.svg}
+        - {name: CSS, icon: css.svg}
+        - {name: LaTeX, icon: latex.svg}
+    - name: Machine learning
+      items:
+        - {name: PyTorch, icon: pytorch.svg}
+        - {name: TensorFlow, icon: tensorflow.svg}
+        - {name: scikit-learn, icon: scikitlearn.svg}
+        - {name: spaCy, icon: spacy.svg}
+        - {name: Hugging Face, icon: huggingface.svg}
+    - name: Databases
+      items:
+        - {name: PostgreSQL, icon: postgres.svg}
+        - {name: MySQL, icon: mysql.svg}
+        - {name: MongoDB, icon: mongodb.png}
+        - {name: Chroma, icon: chroma.png}
+        - {name: SQLite, icon: sqlite.svg}
+        - {name: Neo4j, icon: neo4j.svg}
+        - {name: Redis, icon: redis.svg}
+        - {name: DuckDB, icon: duckdb.svg}
+    - name: MLOps frameworks
+      items:
+        - {name: Kubeflow, icon: kubeflow.svg}
+        - {name: MLflow, icon: mlflow.svg}
+        - {name: Airflow, icon: airflow.svg}
+        - {name: DVC, icon: dvc.svg}
+        - {name: Docker, icon: docker2.svg}
+        - {name: Kubernetes, icon: kubernetes.svg}
+        - {name: OpenShift, icon: openshift.svg}
+        - {name: AWS SageMaker, icon: aws.png}
+        - {name: Databricks, icon: databricks.svg}
+    - name: "Cloud & architecture"
+      items:
+        - {name: AWS, icon: aws.png}
+        - {name: Google Cloud, icon: gcp.svg}
+        - {name: Alibaba Cloud, icon: alibabacloud.svg}
+        - {name: IBM Cloud, icon: ibmcloud.png}
+        - {name: Linux, icon: linux.svg}
+        - {name: Load balancing, icon: line/loadbalancing.svg}
+        - {name: "Horizontal & vertical scaling", icon: line/scaling.svg}
+        - {name: Sharding, icon: line/sharding.svg}
+        - {name: Replication, icon: line/replication.svg}
+        - {name: Idempotency, icon: line/idempotency.svg}
+        - {name: Cloud-native security, icon: line/cloudsecurity.svg}
+        - {name: Distributed computing, icon: line/distributed.svg}
 
 - id: business
-  title: Sales & customer engagement
+  title: "Sales & customer engagement"
   groups:
-  - name: Technical sales
-    items:
-    - Solution selling
-    - Discovery & requirements
-    - Product demos
-    - POC design & delivery
-    - RFP/RFI & security questionnaires
-    - Technical objection handling
-    - Competitive positioning
-    - Value-based selling
-    - Pre-sales solution architecture
-  - name: Customer engagement
-    items:
-    - Executive presentations
-    - Technical workshops
-    - Stakeholder management
-    - Customer onboarding
-    - Webinars & conference talks
-    - Technical writing
-    - Cross-functional collaboration
-    - Event management
+    - name: Technical sales
+      items:
+        - {name: Solution selling, icon: line/solutionselling.svg}
+        - {name: "Discovery & requirements", icon: line/discovery.svg}
+        - {name: Product demos, icon: line/demos.svg}
+        - {name: "POC design & delivery", icon: line/poc.svg}
+        - {name: "RFP/RFI & security questionnaires", icon: line/rfp.svg}
+        - {name: Technical objection handling, icon: line/objections.svg}
+        - {name: Competitive positioning, icon: line/positioning.svg}
+        - {name: Value-based selling, icon: line/valueselling.svg}
+        - {name: Pre-sales solution architecture, icon: line/presales.svg}
+    - name: Customer engagement
+      items:
+        - {name: Executive presentations, icon: line/execpresent.svg}
+        - {name: Technical workshops, icon: line/workshops.svg}
+        - {name: Stakeholder management, icon: line/stakeholders.svg, note: CISO · Engineering · Legal}
+        - {name: Customer onboarding, icon: line/onboarding.svg}
+        - {name: "Webinars & conference talks", icon: line/webinars.svg}
+        - {name: Technical writing, icon: line/techwriting.svg}
+        - {name: Cross-functional collaboration, icon: line/crossfunctional.svg, note: Product · Engineering · Sales}
+        - {name: Event management, icon: line/events.svg}
 
 - id: ai-safety
   title: AI safety
   text: Frameworks and tools for AI governance, security, evaluation and explainability.
   groups:
-  - name: AI governance & compliance
-    items:
-    - NIST AI RMF
-    - EU AI Act
-    - ISO/IEC 42001
-    - OWASP LLM Top-10
-    - MITRE ATLAS
-    - SaferAI Framework
-  - name: AI security & guardrails
-    items:
-    - Garak
-    - PyRIT
-    - Promptfoo
-    - Giskard
-    - DeepEval
-    - LLM Guard
-    - Guardrails AI
-    - NeMo Guardrails
-    - Bedrock Guardrails
-    - Rebuff
-    - HarmBench
-    - ART
-  - name: AI evaluation & monitoring
-    items:
-    - Inspect
-    - lm-evaluation-harness
-    - HELM
-    - Langfuse
-    - Arize Phoenix
-    - WhyLabs
-    - Weights & Biases
-    - Evidently AI
-  - name: Explainability & alignment
-    items:
-    - SHAP
-    - LIME
-    - Captum
-    - InterpretML
-    - TransformerLens
-    - SAELens
-    - RLHF
-    - DPO
-    - Constitutional AI
-    - TRL
+    - name: "AI governance & compliance"
+      items:
+        - {name: NIST AI RMF, icon: nist.png, note: NIST}
+        - {name: EU AI Act, icon: euaiact.svg, note: European Union}
+        - {name: ISO/IEC 42001, icon: line/iso.svg, note: AI management system}
+        - {name: OWASP LLM Top-10, icon: owasp.png, note: OWASP}
+        - {name: MITRE ATLAS, icon: mitreatlas.png, note: MITRE}
+        - {name: SaferAI Framework, icon: line/saferai.svg, note: SaferAI}
+    - name: "AI security & guardrails"
+      items:
+        - {name: Garak, icon: garak.svg, note: NVIDIA}
+        - {name: PyRIT, icon: pyrit.png, note: Microsoft Azure}
+        - {name: Promptfoo, icon: promptfoo.png, note: Red-teaming}
+        - {name: Giskard, icon: giskard.png, note: LLM testing}
+        - {name: DeepEval, icon: deepeval.png, note: Confident AI}
+        - {name: LLM Guard, icon: protectai.png, note: Protect AI}
+        - {name: Guardrails AI, icon: guardrailsai.png, note: Validation}
+        - {name: NeMo Guardrails, icon: garak.svg, note: NVIDIA}
+        - {name: Bedrock Guardrails, icon: aws.png, note: AWS}
+        - {name: Rebuff, icon: protectai.png, note: Protect AI}
+        - {name: HarmBench, icon: harmbench.png, note: Center for AI Safety}
+        - {name: ART, icon: art.png, note: Adversarial Robustness Toolbox}
+    - name: "AI evaluation & monitoring"
+      items:
+        - {name: Inspect, icon: line/gauge.svg, note: UK AI Security Institute}
+        - {name: lm-evaluation-harness, icon: eleuther.png, note: EleutherAI}
+        - {name: HELM, icon: helm.png, note: Stanford CRFM}
+        - {name: Langfuse, icon: langfuse.png, note: LLM observability}
+        - {name: Arize Phoenix, icon: arize.png, note: Arize AI}
+        - {name: WhyLabs, icon: whylabs.png, note: Monitoring}
+        - {name: "Weights & Biases", icon: wandb.svg, note: Experiment tracking}
+        - {name: Evidently AI, icon: evidently.png, note: "Drift & quality"}
+    - name: "Explainability & alignment"
+      items:
+        - {name: SHAP, icon: shap.png, note: Shapley values}
+        - {name: LIME, icon: line/lime.svg, note: Local surrogates}
+        - {name: Captum, icon: pytorch.svg, note: PyTorch}
+        - {name: InterpretML, icon: interpretml.png, note: Microsoft}
+        - {name: TransformerLens, icon: line/transformerlens.svg, note: Mech. interp}
+        - {name: SAELens, icon: line/saelens.svg, note: Sparse autoencoders}
+        - {name: RLHF, icon: line/rlhf.svg, note: Human feedback}
+        - {name: DPO, icon: line/dpo.svg, note: Preference optimisation}
+        - {name: Constitutional AI, icon: line/cai.svg, note: Principle-based}
+        - {name: TRL, icon: huggingface.svg, note: Hugging Face}

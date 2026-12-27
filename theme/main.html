@@ -34,7 +34,7 @@
       <a class="brand" href="{{ nav.homepage.url | url }}">{% include "partials/mark.svg.html" %}<span>Mukul Namagiri</span></a>
       <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
       <nav class="nav-links" id="nav" aria-label="Main">
-        {% for item in nav.items[1:5] %}<a href="{{ item.url | url }}"{% if item.active %} aria-current="page"{% endif %}>{{ item.title }}</a>
+        {% for item in nav.items[1:6] %}<a href="{{ item.url | url }}"{% if item.active %} aria-current="page"{% endif %}>{{ item.title }}</a>
         {% endfor %}<a href="#contact">Contact</a>
       </nav>
     </div>

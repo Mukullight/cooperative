@@ -23,7 +23,7 @@ Most of the site is generated from `data/`:
 | `data/writing.yml` | Every article, dashboard and book chapter on Research and Writing |
 | `data/projects.yml` | Projects, and the Factity list on Experience |
 | `data/experience.yml` | Roles, education, awards, volunteering |
-| `data/skills.yml` | Skills |
+| `data/skills.yml` | Skills, with an icon for each from `docs/images/skills/` |
 | `data/books.yml` | Bookshelf |
 
 To add an article, add an entry to `data/writing.yml` and a 960x600 preview to `docs/images/writing/`. The home page search picks it up automatically.
