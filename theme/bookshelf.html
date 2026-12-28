@@ -1,16 +1,17 @@
 {% extends "main.html" %}
 {% block content %}
-<div class="wrap page-intro"><p class="statement">Books I’ve read and keep going back to.</p></div>
+<div class="wrap page-intro"><p class="statement">Books I’ve read and keep going back to. I got most of them through my university library.</p></div>
 {% for g in data.books %}
 <section class="band first">
   <div class="wrap shelf">
     <h2 class="h3">{{ g.name }}</h2>
     <ul class="books">
-      {% for b in g.books %}
-      <li><span class="cover"><img src="{{ ('images/books/' ~ b[0]) | url }}" alt="" loading="lazy"></span><strong>{{ b[1] }}</strong><span>{{ b[2] }}</span></li>
+      {% for b in g.books %}{% set what = 'Free official copy' if b.free else 'Find in a library' if 'openlibrary' in (b.at or '') or 'worldcat' in (b.at or '') else 'Publisher’s page' %}{% set file = 'images/books/%02d.svg' | format(b.id) %}
+      <li><span class="cover"><img src="{{ file | url }}" alt="" loading="lazy"></span><strong>{{ b.title }}</strong><span>{{ b.by }}</span><span class="pub">{{ b.pub }}</span>{% if b.at %}<a class="get" href="{{ b.at | e }}" target="_blank" rel="noopener" aria-label="{{ what }}: {{ b.title | e }}">{{ what }} ↗</a>{% endif %}</li>
       {% endfor %}
     </ul>
   </div>
 </section>
 {% endfor %}
+<div class="wrap"><p class="shelf-note">The covers are original designs made for this site, not the publishers’ artwork. Each link goes to a free copy from the author or publisher where there is one, and otherwise to a library catalogue or the publisher.</p></div>
 {% endblock %}
