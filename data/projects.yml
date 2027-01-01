@@ -74,31 +74,38 @@
     - [Browse the calendar, "https://mukullight.github.io/llm-architecture-gallery/"]
     - [Source on GitHub, "https://github.com/Mukullight/llm-architecture-gallery"]
 
-- id: fellowship-plan
-  title: Fellowship programme plan
-  type: Operations
-  image: fellowship-plan.jpg
-  alt: ClickUp board holding the plan’s 21 documents, in columns for initiation, planning, execution, monitoring and closing
-  text: "How I would run a 12-week AI safety fellowship for 15 fellows and 8 mentors, in 21 documents tracked on a ClickUp board: selection with a scoring rubric and interviews, mentor contracts, spending approvals, a risk register and a weekly KPI sheet. A written work task based on Apart Research’s fellowship model. The programme never ran."
-  stack: [ClickUp, Project management]
+- id: can-machines-think
+  title: Can machines think?
+  type: 3D animation
+  image: can-machines-think.jpg
+  alt: Title card reading Can machines think?, a short film about Alan Turing’s imitation game
+  text: "A short animated film about Alan Turing’s imitation game, just under four minutes, with sound. It is rendered live in the browser as a 3D scene, and its quotations come from Turing’s 1950 paper."
+  stack: [Three.js, WebGL, JavaScript, Web Audio]
   links:
-    - [Read the documents, "https://github.com/Mukullight/apart-research-example-repository"]
+    - [Watch the film, "https://mukullight.github.io/llm-architecture-gallery/imitation-game/"]
+    - [Source on GitHub, "https://github.com/Mukullight/llm-architecture-gallery/tree/main/imitation-game"]
 
-- id: labkit
-  title: labkit
-  type: Reliability
-  text: The platform under my four agent-safety dashboards. It launches GPU jobs, retries temporary failures, stops stuck ones, and refuses to publish a run whose results got worse than the last one. It runs on my laptop for my own projects and has not been run for a team.
-  stack: [Python, PostgreSQL, SQLAlchemy, Prefect, MLflow, Docker Compose, S3, GitHub Actions]
+- id: gram-nuclear
+  title: Robots that forget nuclear physics
+  type: Unlearning
+  image: gram-nuclear.jpg
+  alt: Title card reading Robots that forget nuclear physics, beside a cartoon robot
+  text: "I tested GRAM, a way to teach a model one domain in a module you can delete, on nuclear-physics papers. Deleting the module cut nuclear knowledge from 47% of the baseline’s to 12%, close to the 4% of a model that never saw the data, but a fine-tuning attack brought more of it back. Trained from scratch at 77M parameters on free Databricks compute."
+  stack: [PyTorch, Databricks, Python]
   links:
-    - [Source on GitHub, "https://github.com/Mukullight/deployapollo/tree/main/packages/labkit"]
+    - [Read the write-up, "https://mukullight.github.io/random/gram_nuclear/blog/"]
+    - [Source on GitHub, "https://github.com/Mukullight/random/tree/main/gram_nuclear"]
 
-- id: drift-correction
-  title: Drift correction, Brazil AI Alignment Hackathon
-  type: Fine-tuning
-  text: A 3B model trained to catch its own drift flagged 40 of 40 inserted cases. A control model showed that the later effects came from fine-tuning in general. Built with ezeleis.
-  stack: [Fine-tuning, Evaluation]
+- id: less-wrong-analysis
+  title: Less Wrong analysis
+  type: Animated essay
+  image: less-wrong-analysis.jpg
+  alt: Plato and Aristotle, cut from a Renaissance painting, debating the orthogonality thesis
+  text: "My notes on twelve Less Wrong posts about the orthogonality thesis, acted out by figures cut from Renaissance paintings. One page for each post, each with its own numbered sources."
+  stack: [Python, HTML, CSS, JavaScript]
   links:
-    - [Source on GitHub, "https://github.com/Mukullight/open-source-hackathon-public-project"]
+    - [Read it, "https://mukullight.github.io/random/less_wrong_analysis/"]
+    - [Source on GitHub, "https://github.com/Mukullight/random/tree/main/less_wrong_analysis"]
 
 - id: orange
   title: Orange
