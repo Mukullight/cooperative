@@ -63,6 +63,43 @@
   result: A deployed supervised model that predicts PV output from environmental variables.
   stack: [MLflow, SageMaker, scikit-learn, Python, Redis, Flask]
 
+- id: llm-architecture-gallery
+  title: LLM Architecture Gallery, in release order
+  type: Model architectures
+  image: llm-architecture-gallery.jpg
+  alt: The release calendar, with a headline, four summary figures and a month grid for November 2019
+  text: "All 152 architectures in Sebastian Raschka’s LLM Architecture Gallery, from GPT-2 XL in 2019 to December 2026, laid out as a release calendar. Each model has its own page with its diagram, key specs and the math of every layer, and a table shows when each idea, such as grouped-query attention or mixture of experts, first appears."
+  stack: [Python, GitHub Pages]
+  links:
+    - [Browse the calendar, "https://mukullight.github.io/llm-architecture-gallery/"]
+    - [Source on GitHub, "https://github.com/Mukullight/llm-architecture-gallery"]
+
+- id: fellowship-plan
+  title: Fellowship programme plan
+  type: Operations
+  image: fellowship-plan.jpg
+  alt: ClickUp board holding the plan’s 21 documents, in columns for initiation, planning, execution, monitoring and closing
+  text: "How I would run a 12-week AI safety fellowship for 15 fellows and 8 mentors, in 21 documents tracked on a ClickUp board: selection with a scoring rubric and interviews, mentor contracts, spending approvals, a risk register and a weekly KPI sheet. A written work task based on Apart Research’s fellowship model. The programme never ran."
+  stack: [ClickUp, Project management]
+  links:
+    - [Read the documents, "https://github.com/Mukullight/apart-research-example-repository"]
+
+- id: labkit
+  title: labkit
+  type: Reliability
+  text: The platform under my four agent-safety dashboards. It launches GPU jobs, retries temporary failures, stops stuck ones, and refuses to publish a run whose results got worse than the last one. It runs on my laptop for my own projects and has not been run for a team.
+  stack: [Python, PostgreSQL, SQLAlchemy, Prefect, MLflow, Docker Compose, S3, GitHub Actions]
+  links:
+    - [Source on GitHub, "https://github.com/Mukullight/deployapollo/tree/main/packages/labkit"]
+
+- id: drift-correction
+  title: Drift correction, Brazil AI Alignment Hackathon
+  type: Fine-tuning
+  text: A 3B model trained to catch its own drift flagged 40 of 40 inserted cases. A control model showed that the later effects came from fine-tuning in general. Built with ezeleis.
+  stack: [Fine-tuning, Evaluation]
+  links:
+    - [Source on GitHub, "https://github.com/Mukullight/open-source-hackathon-public-project"]
+
 - id: orange
   title: Orange
   type: Social network
