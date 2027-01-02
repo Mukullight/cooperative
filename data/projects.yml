@@ -88,12 +88,13 @@
 - id: gram-nuclear
   title: Robots that forget nuclear physics
   type: Unlearning
-  image: gram-nuclear.jpg
-  alt: Title card reading Robots that forget nuclear physics, beside a cartoon robot
-  text: "I tested GRAM, a way to teach a model one domain in a module you can delete, on nuclear-physics papers. Deleting the module cut nuclear knowledge from 47% of the baseline’s to 12%, close to the 4% of a model that never saw the data, but a fine-tuning attack brought more of it back. Trained from scratch at 77M parameters on free Databricks compute."
+  image: gram-nuclear-chat.jpg
+  alt: "The GRAM nuclear chat: pick chat-tuned or base models, with and without the nuclear module, and talk to them side by side"
+  text: "I tested GRAM, a way to teach a model one domain in a module you can delete, on nuclear-physics papers. Deleting the module cut nuclear knowledge from 47% of the baseline’s to 12%, close to the 4% of a model that never saw the data, but a fine-tuning attack brought more of it back. Trained from scratch at 77M parameters on free Databricks compute. The chat lets you talk to all six models side by side."
   stack: [PyTorch, Databricks, Python]
   links:
-    - [Read the write-up, "https://mukullight.github.io/random/gram_nuclear/blog/"]
+    - [Open the chat, "https://mukullight.github.io/random/gram_nuclear/playground/"]
+    - [Read the blog post, "https://mukullight.github.io/random/gram_nuclear/blog/"]
     - [Source on GitHub, "https://github.com/Mukullight/random/tree/main/gram_nuclear"]
 
 - id: less-wrong-analysis
