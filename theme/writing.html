@@ -50,35 +50,75 @@
 <section class="band tone-grey" id="foundations">
   <div class="wrap rail">
     <div class="rail-side"><h2 class="h2">Foundations</h2><p>The mathematics behind machine learning, written for practitioners, and methods for more robust training.</p></div>
-    <ol class="index">
-      {% for w in data.writing if w.section in ('foundations', 'techniques') %}
-      <li id="{{ w.id }}">
-        <span class="index-n" aria-hidden="true">{{ '%02d' % loop.index }}</span>
-        <div class="index-t">
-          <p class="meta">{{ w.tag }}</p>
-          <h3><a href="{{ w.url }}" target="_blank" rel="noopener">{{ w.title }}</a></h3>
-          <p>{{ w.text }}</p>
-        </div>
-        <span class="arr" aria-hidden="true">↗</span>
-      </li>
+    {% set found = data.writing | selectattr('section', 'in', ['foundations', 'techniques']) | list %}
+    {% set shelves = [('Mathematics', ['linalg', 'calculus', 'stats']), ('Learning theory', ['slt', 'rl']), ('Inside the model', ['transformer', 'weights', 'cot'])] %}
+    {% set placed = shelves | map(attribute=1) | sum(start=[]) %}
+    <div class="syllabus">
+      {% for name, ids in shelves %}
+      <section class="shelf-group">
+        <h3 class="shelf-h"><span>{{ name }}</span><span class="shelf-c">{{ ids | length }}</span></h3>
+        <ol class="lessons">
+          {% for id in ids %}{% set w = writing[id] %}{% if w %}
+          <li id="{{ w.id }}">
+            <span class="thumb lesson-img"><img src="{{ ('images/writing/' ~ w.image) | url }}" alt="" width="960" height="600" loading="lazy"></span>
+            <div class="lesson-t">
+              {% if w.tag != name %}<p class="meta">{{ w.tag }}</p>{% endif %}
+              <h4><a href="{{ w.url }}" target="_blank" rel="noopener">{{ w.title }}</a></h4>
+              <p>{{ w.text }}</p>
+            </div>
+            <span class="arr" aria-hidden="true">↗</span>
+          </li>
+          {% endif %}{% endfor %}
+        </ol>
+      </section>
       {% endfor %}
-    </ol>
+      {% set rest = found | rejectattr('id', 'in', placed) | list %}
+      {% if rest %}
+      <section class="shelf-group">
+        <h3 class="shelf-h"><span>More</span><span class="shelf-c">{{ rest | length }}</span></h3>
+        <ol class="lessons">
+          {% for w in rest %}
+          <li id="{{ w.id }}">
+            <span class="thumb lesson-img"><img src="{{ ('images/writing/' ~ w.image) | url }}" alt="" width="960" height="600" loading="lazy"></span>
+            <div class="lesson-t"><p class="meta">{{ w.tag }}</p><h4><a href="{{ w.url }}" target="_blank" rel="noopener">{{ w.title }}</a></h4><p>{{ w.text }}</p></div>
+            <span class="arr" aria-hidden="true">↗</span>
+          </li>
+          {% endfor %}
+        </ol>
+      </section>
+      {% endif %}
+    </div>
   </div>
 </section>
 
 <section class="band tone-deep" id="book">
   <div class="wrap">
     {% set book = writing['safe-ai-book'] %}
-    <div class="split"><h2 class="h2"><a href="{{ book.url }}" target="_blank" rel="noopener">{{ book.title }}</a></h2><div class="intro"><p>{{ book.text }}</p><p class="more"><a href="{{ book.url }}" target="_blank" rel="noopener">Open the book <span aria-hidden="true">↗</span></a></p></div></div>
-    <ol class="chapters">
-      {% for w in wip if w.tag.startswith('Chapter') %}
+    {% set ns = namespace(chapters=[]) %}{% for w in wip if w.tag.startswith('Chapter') %}{% set ns.chapters = ns.chapters + [w] %}{% endfor %}{% set chapters = ns.chapters %}
+    <header class="book-head">
+      <p class="meta book-kicker">Book · open draft</p>
+      <h2 class="book-title"><a href="{{ book.url }}" target="_blank" rel="noopener">{{ book.title }}</a></h2>
+      <div class="book-side">
+        <p>{{ book.text }}</p>
+        <dl class="book-facts">
+          <div><dt>Chapters</dt><dd>{{ chapters | length }}</dd></div>
+          <div><dt>Appendices</dt><dd>13</dd></div>
+          <div><dt>Published with</dt><dd>Factity</dd></div>
+        </dl>
+        <p class="more"><a href="{{ book.url }}" target="_blank" rel="noopener">Open the book <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </header>
+    <ol class="toc">
+      {% for w in chapters %}
       {% set parts = w.tag.split(' · ') %}
       <li>
-        <span class="ch-n" aria-hidden="true">{{ '%02d' % (parts[0].split(' ')[1] | int) }}</span>
-        <p class="meta"><span class="visually-hidden">{{ parts[0] }} · </span>{{ parts[1] if parts | length > 1 else '' }}</p>
-        <h3><a href="{{ w.url }}" target="_blank" rel="noopener">{{ w.title }}</a></h3>
-        <p>{{ w.text }}</p>
-        <p class="more" aria-hidden="true">Read the draft ↗</p>
+        <span class="toc-img"><img src="{{ ('images/writing/' ~ w.image) | url }}" alt="" width="960" height="600" loading="lazy"></span>
+        <div class="toc-t">
+          <p class="toc-meta"><span class="ch-n">{{ '%02d' % (parts[0].split(' ')[1] | int) }}</span><span class="toc-topic"><span class="visually-hidden">{{ parts[0] }} · </span>{{ parts[1] if parts | length > 1 else '' }}</span></p>
+          <h3><a href="{{ w.url }}" target="_blank" rel="noopener">{{ w.title }}</a></h3>
+          <p>{{ w.text }}</p>
+          <p class="more" aria-hidden="true">Read the draft <span class="arr">↗</span></p>
+        </div>
       </li>
       {% endfor %}
     </ol>
