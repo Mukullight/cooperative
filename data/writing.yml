@@ -195,6 +195,7 @@
 
 - id: questions
   section: essays
+  featured: true
   title: 'AI safety: a precipice'
   tag: Governance
   text: Questions lead to answers — key open questions in AI safety and governance.
